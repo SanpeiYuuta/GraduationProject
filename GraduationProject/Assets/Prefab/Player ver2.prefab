@@ -201,7 +201,7 @@ GameObject:
   - component: {fileID: 5886200706478569195}
   - component: {fileID: 9043435450391048198}
   - component: {fileID: -6821812751232182290}
-  - component: {fileID: 9056995213916598031}
+  - component: {fileID: -1742405645012000525}
   m_Layer: 0
   m_Name: Player ver2
   m_TagString: Player
@@ -360,6 +360,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAvatar
   _m_hp: 20
+  m_maxBarrierEnergy: 100
   _NickName:
     _length: 0
     _data:
@@ -474,7 +475,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc7f24cd8cb06884cbfb746b9dba7f86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
---- !u!114 &9056995213916598031
+--- !u!114 &-1742405645012000525
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -483,11 +484,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4063018937512179904}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1541381998, guid: e725a070cec140c4caffb81624c8c787, type: 3}
+  m_Script: {fileID: 11500000, guid: 593735cdfdd8ce340b72c4bbec9074e7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Fusion.Runtime.dll::Fusion.NetworkObjectPrefabData
-  Guid:
-    RawGuidValue: f8e94a451a955b6439e49198a3468d0el
+  m_EditorClassIdentifier: Assembly-CSharp::GroundCheck
+  m_parentObj: {fileID: 4063018937512179904}
+  m_lenght: 1
 --- !u!1 &6352092946925368598
 GameObject:
   m_ObjectHideFlags: 0

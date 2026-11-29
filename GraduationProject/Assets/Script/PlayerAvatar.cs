@@ -173,7 +173,6 @@ public class PlayerAvatar : NetworkBehaviour
         // バトルマネージャーに自分を渡す
         var battleManagerObj = GameObject.Find("GameBattleManager(Clone)");
         GameBattleManager battleManager = new GameBattleManager();
-        //Debug.Log("バトルマネージャーのStateAuthorityは" + batteleManagerStateAuthorty);
 
         if (!battleManagerObj)
         {
@@ -202,7 +201,6 @@ public class PlayerAvatar : NetworkBehaviour
 
         // ボタンに対して自分を登録する
         var reStartButton = GameObject.Find("Canvas");
-        Debug.Log(reStartButton);
         reStartButton.GetComponent<ReStartButton>().SetParentObject(Object);
 
         // 攻撃マネージャーに対して自分を登録する
@@ -254,12 +252,10 @@ public class PlayerAvatar : NetworkBehaviour
         if (m_barrier.activeSelf)
         {
             m_currentBarrierEnergy -= 10.0f * delta; // エネルギーを消費する
-            Debug.Log("バリアエネルギー" + m_currentBarrierEnergy);
 
             // エネルギーを使い切った時
             if (m_currentBarrierEnergy <= 0.0f)
             {
-                Debug.Log("バリアエネルギーがなくなった");
                 m_currentBarrierEnergy = 0.0f;
                 m_barrier.SetActive(false); // バリアを無効化する
             }
@@ -287,7 +283,7 @@ public class PlayerAvatar : NetworkBehaviour
         //animator.SetBool("Jump", !grounded && vy > 4.0f);
         //animator.SetBool("Grounded", grounded);
         //animator.SetBool("FreeFall", !grounded && vy < -4.0f);
-        animator.SetFloat("MotionSpeed", 1.0f);
+        //animator.SetFloat("MotionSpeed", 1.0f);
 
         // ステートマシンの更新
         //m_stateMachineAttack.OnUpdate();
@@ -351,13 +347,12 @@ public class PlayerAvatar : NetworkBehaviour
 
         if(0.5f < m_adsChange.ReadValue<float>())
         {
-            Debug.Log("トリガーが押された");
+            //Debug.Log("トリガーが押された");
         }
 
         // カメラ追従処理の更新
         if (m_inputActions["MoveTypeChange"].WasPressedThisFrame())
         {
-            Debug.Log("移動方法が変わったよ");
             m_cameraFllow = !m_cameraFllow;
         }
     }
@@ -510,7 +505,6 @@ public class PlayerAvatar : NetworkBehaviour
         // バリアを貼っているとダメージは受けない
         if(m_barrier.activeSelf)
         {
-            Debug.Log("バリアで防いだ");
             var attackType = attackDeta.attackType;
             if(attackType == AttackType.Melee)
             {
@@ -526,7 +520,6 @@ public class PlayerAvatar : NetworkBehaviour
             }
         }
 
-        Debug.Log("ダメージを受けた");
         m_hp -= attackDeta.attackPower;
     }
 

@@ -107,7 +107,7 @@ public class DamageObject : MonoBehaviour
         else if(other.gameObject.tag == "PunchingBag")
         {
             var punchingBag = other.gameObject.GetComponent<PunchingBag>();
-            punchingBag.Damage(m_hitInfo.attackName);
+            punchingBag.Damage(m_hitInfo.attackName,m_parentObj.transform.position);
         }
     }
 

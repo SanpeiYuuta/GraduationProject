@@ -18,6 +18,9 @@ public class PunchingBagDefaultState : PunchingBagBaseState
     public override void OnUpdate()
     {
         base.OnUpdate();
+
+        // ˆÚ“®‚Í‚µ‚È‚¢
+        //m_parentObject.GetComponent<PunchingBag>().Velocity = Vector3.zero;
     }
 
     public override void OnExit()

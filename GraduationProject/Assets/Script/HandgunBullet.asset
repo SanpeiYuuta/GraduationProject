@@ -17,5 +17,5 @@ MonoBehaviour:
   stunTime: 0
   hitStopTime: 0
   attackPower: 1
-  knockbackForce: 0
+  knockbackForce: 3
   knockbackDirection: {x: 0, y: 0, z: 0}

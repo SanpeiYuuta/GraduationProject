@@ -8,6 +8,7 @@ public class PunchingBagStateMachineBase : StateMachineBase
     public PunchingBagStateMachineBase(GameObject parentObject) : base(parentObject)
     {
         AddState("Default", new PunchingBagDefaultState(parentObject));
+        AddState("Hit", new PunchingBagHitState(parentObject));
         ChangeState("Default");
     }
 

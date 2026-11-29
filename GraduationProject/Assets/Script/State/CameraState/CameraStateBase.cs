@@ -60,7 +60,7 @@ public class CameraStateBase : StateBase
         m_cameraMove = InputSystem.actions.FindAction("CameraMove");
         m_range = 5.0f;
         m_height = 5.0f;
-        m_limitRadX = new Vector2(60.0f, 120.0f); // radX制限決める
+        m_limitRadX = new Vector2(60.0f * Mathf.Deg2Rad, 120.0f * Mathf.Deg2Rad); // radX制限決める
 
         m_rad = m_parentCamera.GetComponent<CameraMoveVer2>().rad;
         m_radX = m_parentCamera.GetComponent<CameraMoveVer2>().RadX;
@@ -87,17 +87,8 @@ public class CameraStateBase : StateBase
         m_rad += angle * m_deltaTime;
         m_radX += angleY * m_deltaTime;
 
-        //カメラ回転制限
-        if (m_limitRadX.x * Mathf.Deg2Rad > m_radX)
-        {
-            // 下限制限
-            m_radX = m_limitRadX.x * Mathf.Deg2Rad;
-        }
-        else if (m_limitRadX.y * Mathf.Deg2Rad < m_radX)
-        {
-            // 上限制限
-            m_radX = m_limitRadX.y * Mathf.Deg2Rad;
-        }
+        // カメラ制限回転
+        m_radX = LimitAngleToRad(m_limitRadX.x, m_limitRadX.y, m_radX);
 
         // レイ関係
         m_cameraDefaultVec.x = (Mathf.Cos(m_rad) * Mathf.Sin(m_radX) * m_range);
@@ -125,5 +116,26 @@ public class CameraStateBase : StateBase
 
         return addAngle;
     }
+
+    // 角度制限(Radとして戻り値は来る)
+    // minRad：最小の制限したい角度 maxRad：最大の制限したい角度 limitAngle：制限したい角度の変数
+    public float LimitAngleToRad(float minRad,float maxRad,float limitAngle)
+    {
+        if (minRad > limitAngle)
+        {
+            // 下限制限
+            limitAngle = minRad;
+        }
+        else if (maxRad < limitAngle)
+        {
+            // 上限制限
+            limitAngle = maxRad;
+        }
+
+        return limitAngle;
+    }
+
+    // カメラの移動、回転位置を決めるアップデート処理
+
 
 }

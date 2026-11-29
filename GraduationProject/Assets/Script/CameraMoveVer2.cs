@@ -58,7 +58,7 @@ public class CameraMoveVer2 : MonoBehaviour
         // 追跡対象がいなければ処理を行わない
         if (!m_originObject) return;
 
-        // プレイヤーの移動方法からカメラの配置変更します
+        // プレイヤーの移動方法からカメラの配置変更します(ここの処理は関数化します)
         bool playerMoveType = m_originObject.GetComponent<PlayerAvatar>().CameraFllow;
         if (playerMoveType != m_beforPlayerCamerafllow)
         {
@@ -79,58 +79,12 @@ public class CameraMoveVer2 : MonoBehaviour
         //中心点の座標取得して自分もその座標にする
         originPos = m_originObject.transform.position;
         //originPos.y = m_height;
-        ////transform.position = originPos;
-
-        ////デルタタイム取得
-        //float delta = Time.deltaTime;
-        ////スティックの傾きによって角度を追加する
-        //var cameraMoveValue = m_cameraMove.ReadValue<Vector2>();
-        //float addAngle = -cameraMoveValue.x; // 右スティックの右左の入力を取得
-        //float addAngleY = cameraMoveValue.y; // 右スティックの上下入力を取得
-
-        ////スティックのデットゾーンを決める
-        //addAngle = DeadZone(addAngle);
-        //addAngleY = DeadZone(addAngleY);
-
-        ////スティックの傾きによってカメラの向きを回転させる
-        //float angle = (addAngle * m_speed);
-        //float angleY = (addAngleY * m_speed);
-        //m_rad += angle * delta;
-        //m_radX += angleY * delta;
-        //Debug.Log("radX：" + m_radX);
-        ////var cameraRot = transform.eulerAngles;
-        ////cameraRot += new Vector3(angleY, angle) * delta;
-        ////Debug.Log("カメラのX回転:" + m_radX);
-
-        ////カメラ回転制限
-        //if (60.0f * Mathf.Deg2Rad > m_radX)
-        //{
-        //    m_radX = 60.0f * Mathf.Deg2Rad;
-        //}
-        //else if (120.0f * Mathf.Deg2Rad < m_radX)
-        //{
-        //    m_radX = 120.0f * Mathf.Deg2Rad;
-        //}
-
-        //// レイ関係
-        //m_cameraDefaultVec.x = (Mathf.Cos(m_rad) * Mathf.Sin(m_radX) * m_range);
-        //m_cameraDefaultVec.y = Mathf.Cos(m_radX) * m_height;
-        //m_cameraDefaultVec.z = (Mathf.Sin(m_rad) * Mathf.Sin(m_radX) * m_range);
-
-        //// 銃モードの離れる距離プラス
-        //var cameraGunPos = new Vector3();
-        //cameraGunPos.x += Mathf.Cos(m_rad + 90.0f * Mathf.Deg2Rad) * 3.0f;
-        //cameraGunPos.z += Mathf.Sin(m_rad + 90.0f * Mathf.Deg2Rad) * 3.0f;
-
-        //m_differenceVec = m_cameraDefaultVec + cameraGunPos;
-
-        //float rayDistance = m_differenceVec.magnitude;
 
         // レイを出す
-        Debug.DrawRay(originPos, m_differenceVec, new Color(0.0f, 1.0f, 0.0f, 1.0f));
+        Debug.DrawRay(originPos, m_differenceVec, new Color(1.0f, 0.0f, 0.0f, 1.0f));
         Ray ray = new Ray(originPos, m_differenceVec);
 
-        // 移動する予定の場所が障害物に当たっていたらその手前の位置に移動する
+        // 移動する予定の場所が障害物に当たっていたらその手前の位置に移動する(ここも関数化予定)
         RaycastHit rayHit;
         if (Physics.Raycast(ray, out rayHit, m_differenceVec.magnitude))
         {
@@ -148,7 +102,6 @@ public class CameraMoveVer2 : MonoBehaviour
                 m_cameraObject.GetComponent<Transform>().position = originPos + pushVec;
             }
 
-            //m_pushAt = -m_cameraDefaultVec * 1.0f;
             m_atPos = m_originObject.transform.position + m_pushAt;
             m_cameraObject.transform.LookAt(m_atPos);
         }
@@ -160,8 +113,6 @@ public class CameraMoveVer2 : MonoBehaviour
             m_cameraObject.GetComponent<Transform>().position = originPos + m_differenceVec;
 
             m_atPos = m_originObject.transform.position;
-            //m_pushAt = -m_cameraDefaultVec * 1.0f;
-            //Debug.Log("デフォルト差：" + m_pushAt);
             m_cameraObject.transform.LookAt(m_atPos + m_pushAt);
         }
 

@@ -76,7 +76,6 @@ public class GameBattleManager : NetworkBehaviour
                 m_battlePlayers.Add(player);
             }
 
-            Debug.Log("ゲームが開始されます");
             m_gamePhase = E_GamePhase.Start; // ゲームフェーズを開始にする
             return;
         }

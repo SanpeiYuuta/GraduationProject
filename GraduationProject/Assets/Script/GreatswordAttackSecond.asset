@@ -15,7 +15,7 @@ MonoBehaviour:
   attackName: GreatswordAttackSecond
   attackType: 0
   stunTime: 0
-  hitStopTime: 0
+  hitStopTime: 0.1
   attackPower: 10
-  knockbackForce: 0
-  knockbackDirection: {x: 0, y: 0, z: 0}
+  knockbackForce: 1
+  knockbackDirection: {x: 0, y: 0, z: 1}

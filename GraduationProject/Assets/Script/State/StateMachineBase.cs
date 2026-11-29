@@ -84,6 +84,34 @@ public class StateMachineBase
         return null;
     }
 
+    // ステートのゲッタ
+    public StateBase GetState(string stateName)
+    {
+        // フラグとしてステートが受け取れるかをチェックする変数を作る
+        bool chackStateFlag = false;
+
+        // ステートが見つかった場合
+        foreach (var it in m_stateTypes)
+        {
+            if (it.Key == stateName)
+            {
+                chackStateFlag = true;
+                return it.Value;
+            }
+        }
+
+        // 見つからなかった場合
+        if(!chackStateFlag)
+        {
+            Debug.LogError("指定している名前のステートは存在しません。\n" +
+            "if(it.Key == stateName)\n" +
+            "StateBase StateMachineBase::GetState(string stateName)");
+        }
+
+        return null;
+    }
+    
+
     // 現在ステートのゲッタ
     public StateBase GetCurrentState()
     {

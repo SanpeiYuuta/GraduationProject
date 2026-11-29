@@ -73,7 +73,7 @@ public class HandgunHipShotState : PlayerStateAttackBase
                 if(hitObj.tag == "PunchingBag")
                 {
                     var punchingBag = hitObj.GetComponent<PunchingBag>();
-                    punchingBag.Damage("HandgunBullet");
+                    punchingBag.Damage("HandgunBullet",hit.point);
                 }
             }
 

@@ -58,7 +58,6 @@ public class MagicBullet : NetworkBehaviour
         // 親オブジェクトが設定されていない場合は処理を行わない
         if (!m_parentObj) return;
 
-        Debug.Log("更新できている");
         // 移動距離が0以下になったら消滅する
         if (m_moveDistance <= 0)
         {
@@ -83,7 +82,6 @@ public class MagicBullet : NetworkBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        Debug.Log("球がプレイヤーのトリガーに入ったよ");
         // トリガーに入ったオブジェクトがプレイヤーかどうかを判定
         if (other.gameObject.tag == "Player")
         {
@@ -94,7 +92,7 @@ public class MagicBullet : NetworkBehaviour
         else if (other.gameObject.tag == "PunchingBag")
         {
             var punchingBag = other.gameObject.GetComponent<PunchingBag>();
-            punchingBag.Damage(m_hitInfo.attackName);
+            punchingBag.Damage(m_hitInfo.attackName,transform.position);
         }
     }
 
