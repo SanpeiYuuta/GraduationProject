@@ -91,9 +91,10 @@ public class CameraStateBase : StateBase
         m_radX = LimitAngleToRad(m_limitRadX.x, m_limitRadX.y, m_radX);
 
         // レイ関係
-        m_cameraDefaultVec.x = (Mathf.Cos(m_rad) * Mathf.Sin(m_radX) * m_range);
-        m_cameraDefaultVec.y = Mathf.Cos(m_radX) * m_height;
-        m_cameraDefaultVec.z = (Mathf.Sin(m_rad) * Mathf.Sin(m_radX) * m_range);
+        //UpdetaDefaultVec();
+        //m_cameraDefaultVec.x = (Mathf.Cos(m_rad) * Mathf.Sin(m_radX) * m_range);
+        //m_cameraDefaultVec.y = Mathf.Cos(m_radX) * m_height;
+        //m_cameraDefaultVec.z = (Mathf.Sin(m_rad) * Mathf.Sin(m_radX) * m_range);
 
         // 自機に対してのカメラがいる方向を本体に渡しておく
         cameraMove.rad = m_rad;
@@ -135,7 +136,14 @@ public class CameraStateBase : StateBase
         return limitAngle;
     }
 
-    // カメラの移動、回転位置を決めるアップデート処理
+    // カメラの基準距離ベクトルを決めるアップデート処理
+    protected virtual void UpdetaDefaultVec()
+    {
+        // レイ関係
+        m_cameraDefaultVec.x = (Mathf.Cos(m_rad) * Mathf.Sin(m_radX) * m_range);
+        m_cameraDefaultVec.y = Mathf.Cos(m_radX) * m_height;
+        m_cameraDefaultVec.z = (Mathf.Sin(m_rad) * Mathf.Sin(m_radX) * m_range);
+    }
 
 
 }
