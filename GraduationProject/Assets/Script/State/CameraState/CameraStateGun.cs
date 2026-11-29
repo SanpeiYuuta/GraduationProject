@@ -21,6 +21,8 @@ public class CameraStateGun : CameraStateBase
     public override void OnUpdate()
     {
         base.OnUpdate();
+        // DefaultVec更新
+        UpdetaDefaultVec();
 
         var cameraGunPos = new Vector3();
         cameraGunPos.x += Mathf.Cos(m_rad + 90.0f * Mathf.Deg2Rad) * 1.2f;
@@ -51,5 +53,16 @@ public class CameraStateGun : CameraStateBase
     public override void OnExit()
     {
         base.OnExit();
+    }
+
+    protected override void UpdetaDefaultVec()
+    {
+        // 銃状態のカメラの高さ
+        float gunHeight = 0.6f;
+
+        // レイ関係
+        m_cameraDefaultVec.x = (Mathf.Cos(m_rad) * m_range);
+        m_cameraDefaultVec.y = gunHeight;
+        m_cameraDefaultVec.z = (Mathf.Sin(m_rad) * m_range);
     }
 }
