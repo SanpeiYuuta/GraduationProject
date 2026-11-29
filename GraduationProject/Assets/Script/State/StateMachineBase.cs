@@ -1,7 +1,5 @@
-using Fusion;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.XR;
 /// <summary>
 /// 攻撃の状態を管理する基底クラス(ステートマシン)
 /// </summary>
@@ -9,7 +7,7 @@ using UnityEngine.XR;
 public class StateMachineBase
 {
     // 親オブジェクト
-    protected NetworkObject m_parentObject;
+    protected GameObject m_parentObject;
 
     // ステート管理配列
     protected Dictionary<string, StateBase> m_stateTypes = new Dictionary<string, StateBase>();
@@ -18,7 +16,7 @@ public class StateMachineBase
     protected StateBase m_beforState; // 前のステート
 
     // コンストラクタ
-    public StateMachineBase(NetworkObject parentObject)
+    public StateMachineBase(GameObject parentObject)
     {
         m_parentObject = parentObject;
     }
@@ -85,6 +83,34 @@ public class StateMachineBase
 
         return null;
     }
+
+    // ステートのゲッタ
+    public StateBase GetState(string stateName)
+    {
+        // フラグとしてステートが受け取れるかをチェックする変数を作る
+        bool chackStateFlag = false;
+
+        // ステートが見つかった場合
+        foreach (var it in m_stateTypes)
+        {
+            if (it.Key == stateName)
+            {
+                chackStateFlag = true;
+                return it.Value;
+            }
+        }
+
+        // 見つからなかった場合
+        if(!chackStateFlag)
+        {
+            Debug.LogError("指定している名前のステートは存在しません。\n" +
+            "if(it.Key == stateName)\n" +
+            "StateBase StateMachineBase::GetState(string stateName)");
+        }
+
+        return null;
+    }
+    
 
     // 現在ステートのゲッタ
     public StateBase GetCurrentState()

@@ -7,6 +7,9 @@ TagManager:
   - CinemachineTarget
   - DamegeObj
   - DamageObj
+  - Camera
+  - Obstacle
+  - PunchingBag
   layers:
   - Default
   - TransparentFX
