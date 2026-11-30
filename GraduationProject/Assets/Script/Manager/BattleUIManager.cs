@@ -33,13 +33,15 @@ public class BattleUIManager : MonoBehaviour
     void Update()
     {
         // ゲームのフェーズを取得する
-        m_gameBattleManager = GameObject.Find("GameBattleManager(Clone)").GetComponent<GameBattleManager>();
+        var gameObj = GameObject.Find("GameBattleManager(Clone)");
 
         if (!m_gameBattleManager)
         {
             Debug.Log("とおらない");
             return;
         }
+
+        m_gameBattleManager = GameObject.Find("GameBattleManager(Clone)").GetComponent<GameBattleManager>();
         m_gamePhase = m_gameBattleManager.GetGamePhase();
         //Debug.Log($"ゲームフェーズは{m_gamePhase}です。");
 

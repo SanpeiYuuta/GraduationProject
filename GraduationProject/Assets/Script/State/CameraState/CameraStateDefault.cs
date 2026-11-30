@@ -17,6 +17,8 @@ public class CameraStateDefault : CameraStateBase
     public override void OnUpdate()
     {
         base.OnUpdate();
+        // DefaultVecXV
+        UpdetaDefaultVec();
 
         var cameraPushVec = m_cameraDefaultVec;
 
