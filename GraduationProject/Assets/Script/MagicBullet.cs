@@ -19,9 +19,9 @@ public class MagicBullet : NetworkBehaviour
     private Vector3 m_moveVec; // 魔弾の移動量
 
     private NetworkObject m_parentObj; // 魔弾を発射したオブジェクト
-    private NetworkObject m_beforparentObj;
 
-
+    bool m_currentLaunchFlag = false; // 発射フラグ
+    bool m_beforLaunchFlag = false; // 前回の発射フラグ
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public override void Spawned()
@@ -41,38 +41,57 @@ public class MagicBullet : NetworkBehaviour
     {
         float delta = Runner.DeltaTime;
 
-        if (m_parentObj != m_beforparentObj)
-        {
-            if (m_parentObj)
-            {
-                // 球を発射したオブジェクトを受け取る
-                var player = m_parentObj.GetComponent<PlayerAvatar>();
-
-                // 球を発射する方向を決める（プレイヤーの向いている方向にする）
-                m_directionVec = player.transform.forward;
-            }
-
-            m_beforparentObj = m_parentObj;
-        }
-
         // 親オブジェクトが設定されていない場合は処理を行わない
         if (!m_parentObj) return;
 
-        // 移動距離が0以下になったら消滅する
-        if (m_moveDistance <= 0)
+        // 発射フラグが変化した場合の処理
+        if (m_currentLaunchFlag != m_beforLaunchFlag)
         {
-            //var player = m_parentObj.GetComponent<PlayerAvatar>();
-            Runner.Despawn(Object);
-            return;
-            //NetworkRunner.Despawn();
+            if (m_currentLaunchFlag)
+            {
+                // 球を発射したオブジェクトを受け取る
+                var player = m_parentObj.GetComponent<PlayerAvatar>();
+                // 球を発射する方向を決める（プレイヤーの向いている方向にする）
+                m_directionVec = player.transform.forward;
+
+                // 発射されたときの処理
+                // ここでSEを鳴らす
+            }
+
+            m_beforLaunchFlag = m_currentLaunchFlag;
         }
 
-        // 移動
-        m_moveVec = m_directionVec * m_speed * delta;
 
-        // 移動反映
-        transform.position += m_moveVec;
-        m_moveDistance -= m_moveVec.magnitude;
+        switch(m_currentLaunchFlag)
+        {
+            case true:
+                // 移動距離が0以下になったら消滅する
+                if (m_moveDistance <= 0)
+                {
+                    Runner.Despawn(Object);
+                    return;
+                }
+
+                // 移動
+                m_moveVec = m_directionVec * m_speed * delta;
+                // 移動反映
+                transform.position += m_moveVec;
+                m_moveDistance -= m_moveVec.magnitude;
+                break;
+            case false:
+                // 発射前Playerに追従する
+                var parentPos = m_parentObj.transform.position;
+                var parentRot = m_parentObj.transform.rotation;
+                var addPos = new Vector3(1.0f, 1.0f, 0.5f);
+
+                var pos = transform.position;
+                var goalPos = parentPos + parentRot * addPos;
+
+                transform.position = goalPos;
+                break;
+        }
+
+
     }
 
     public void SetParentObj(NetworkObject obj)
@@ -94,6 +113,12 @@ public class MagicBullet : NetworkBehaviour
             var punchingBag = other.gameObject.GetComponent<PunchingBag>();
             punchingBag.Damage(m_hitInfo.attackName,transform.position);
         }
+    }
+
+    public bool LaunchFlag
+    {
+        get { return m_currentLaunchFlag; } 
+        set { m_currentLaunchFlag = value; }
     }
 
 }

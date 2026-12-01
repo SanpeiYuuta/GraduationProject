@@ -26,6 +26,9 @@ public class StateMachinePlayer : NetObjStateMachineBase
         AddState("GreatswordThird", new GreatswordThird(m_parentObject, cameraObject));
         // シューター攻撃
         AddState("BulletAttack", new StateShot(m_parentObject, cameraObject));
+        // シューター動作
+        AddState("MagicBulletCreate", new MagicBulletCreate(m_parentObject, cameraObject));
+        AddState("MagicBulletShot", new MagicBulletShot(m_parentObject, cameraObject));
         // ハンドガン腰打ち攻撃
         AddState("HandgunHipShot", new HandgunHipShotState(m_parentObject, cameraObject));
         ChangeState("Walk");
