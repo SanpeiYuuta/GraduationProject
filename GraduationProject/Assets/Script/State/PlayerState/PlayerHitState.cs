@@ -1,4 +1,5 @@
 using Fusion;
+using System.Collections.Generic;
 using UnityEngine;
 /// <summary>
 /// プレイヤーのヒットステート(喰らいステート)
@@ -24,6 +25,9 @@ public class PlayerHitState : PlayerStateBase
     // 攻撃オブジェクト座標
     private Vector3 m_attackPos;
 
+    // 生成された魔法弾配列
+    private List<NetworkObject> m_magics = new List<NetworkObject>();
+
     public PlayerHitState(NetworkObject parentObject, GameObject cameraObject) : base(parentObject, cameraObject)
     {
 
@@ -36,6 +40,7 @@ public class PlayerHitState : PlayerStateBase
         // 初期化
         m_countHitShotTime = 0.0f;
         m_isKnockback = false;
+        m_magics = new List<NetworkObject>(m_playerAvatar.Magics);
 
         AttackManager manager = GameObject.Find("AttackManager").GetComponent<AttackManager>();
         AttackDeta hitAttack = manager.GetAttackDeta(m_hitAttackName);
@@ -78,6 +83,21 @@ public class PlayerHitState : PlayerStateBase
             m_playerAvatar.Velocity = playerVelocity;
 
             m_isKnockback = true;
+
+            bool magicFlag = m_magics.Count > 0;
+            if(magicFlag)
+            {
+                // 全ての魔法弾に対して暴発させる
+                foreach(var magic in m_magics)
+                {
+                    var magicBullet = magic.GetComponent<MagicBullet>();
+                    magicBullet.LaunchFlag = MagicBulletPhase.AccidentalDischarge;
+                }
+
+                // やりたいことは終わったので魔法弾の配列をクリアする
+                m_playerAvatar.Magics.Clear();
+                m_magics.Clear();
+            }
         }
 
         // ノックバック減少

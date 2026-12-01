@@ -98,6 +98,9 @@ public class PlayerAvatar : NetworkBehaviour
     public bool m_dodgePressed = false;
     public bool m_dodgeReleased = false;
 
+    // 所持している魔法弾配列
+    private List<NetworkObject> m_magics = new List<NetworkObject>();
+
     // カメラ追従フラグ
     private bool m_cameraFllow = false;
 
@@ -483,6 +486,13 @@ public class PlayerAvatar : NetworkBehaviour
     {
         get { return m_canDodgeFlag; }
         set { m_canDodgeFlag = value; }
+    }
+
+    // 魔法弾のリスト
+    public List<NetworkObject> Magics
+    {
+        get { return m_magics; }
+        set { m_magics = value; }
     }
 
     // バリアの表示状態のゲッタ

@@ -43,15 +43,14 @@ public class MagicBulletCreate : PlayerStateBase
             var bullet = attackManager.CreateBulletObjectNetwork("MagicBullet", m_parentObject, spawnPos);
             m_magics.Add(bullet);
             m_createAttackFlag = true;
+
+            // 魔法弾を生成できてる時点で魔法弾を持っていないのでイコールでok
+            m_playerAvatar.Magics = new List<NetworkObject>(m_magics);
         }
 
         // 球を出し終わったので球を発射する待機状態に移行
         if (m_countTime >= m_endTime)
         {
-            // 移行後ステートに対して魔法弾の情報を渡しておく
-            var walkState = m_playerAvatar.GetStateMachinePlayer().GetState("Walk");
-            PlayerStateWalk playerStateWalk = walkState as PlayerStateWalk;
-            playerStateWalk.Magics = m_magics;
             // ステート変更
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Walk");
         }

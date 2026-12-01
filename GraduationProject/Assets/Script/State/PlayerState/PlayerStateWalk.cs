@@ -24,6 +24,9 @@ public class PlayerStateWalk : PlayerStateBase
     public override void OnEnter()
     {
         base.OnEnter();
+
+        // 初期化
+        m_magics = new List<NetworkObject>(m_playerAvatar.Magics);
     }
 
     public override void OnUpdate()
@@ -59,22 +62,12 @@ public class PlayerStateWalk : PlayerStateBase
             case true:
                 if (dodgeInputDeta.pressed && avater.CanDodgeFlag) // 回避状態移行
                 {
-                    // 魔法弾を回避ステートに渡したのち遷移
                     var stateMachine = m_playerAvatar.GetStateMachinePlayer();
-                    var state = stateMachine.GetState("Dodge");
-                    PlayerStateDodge dodgeState = state as PlayerStateDodge;
-                    dodgeState.Magics = new List<NetworkObject>(m_magics); // コピーじゃないとExitで初期化すると次のステートの配列も消える
-
                     stateMachine.ChangeState("Dodge");
-                    m_playerAvatar.CanDodgeFlag = false;
+                    m_playerAvatar.CanDodgeFlag = false; // 回避のクールタイムを開始する
                 }
                 else if (attackAction.pressed) // 攻撃状態移行
                 {
-                    // 魔法弾を発射ステートに渡したのち遷移
-                    var magicShotState = m_playerAvatar.GetStateMachinePlayer().GetState("MagicBulletShot");
-                    MagicBulletShot magicBulletShot = magicShotState as MagicBulletShot;
-                    magicBulletShot.Magics = new List<NetworkObject>(m_magics); // コピーじゃないとExitで初期化すると次のステートの配列も消える
-
                     // 魔法弾発射
                     m_playerAvatar.GetStateMachinePlayer().ChangeState("MagicBulletShot");
                 }

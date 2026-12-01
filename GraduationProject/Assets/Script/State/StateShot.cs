@@ -78,7 +78,7 @@ public class StateShot : PlayerStateAttackBase
         foreach(var magic in m_magics)
         {
             var magicBullet = magic.GetComponent<MagicBullet>();
-            magicBullet.LaunchFlag = true;
+            magicBullet.LaunchFlag = MagicBulletPhase.Launch;
         }
     }
 

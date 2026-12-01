@@ -28,6 +28,7 @@ public class MagicBulletShot : PlayerStateBase
         // 初期化
         m_countTime = 0.0f;
         m_attackFlag = false;
+        m_magics = new List<NetworkObject>(m_playerAvatar.Magics);
     }
 
     public override void OnUpdate()
@@ -67,8 +68,11 @@ public class MagicBulletShot : PlayerStateBase
         foreach (var magic in m_magics)
         {
             var magicBullet = magic.GetComponent<MagicBullet>();
-            magicBullet.LaunchFlag = true;
+            magicBullet.LaunchFlag = MagicBulletPhase.Launch;
         }
+
+        // 魔法弾の情報をクリアする
+        m_playerAvatar.Magics.Clear();
     }
 
     // 魔法弾の情報を受け取る
