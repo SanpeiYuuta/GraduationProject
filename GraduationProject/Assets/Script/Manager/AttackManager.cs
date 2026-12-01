@@ -99,7 +99,7 @@ public class AttackManager : MonoBehaviour
         // –‚–@’e“o˜^
         attackName = "MagicBullet";
         m_attackArray.Add(attackName, m_magicBullet);
-        //m_attackDetaArray.Add(attackName, m_magicBullet.GetComponent<MagicBullet>());
+        m_attackDetaArray.Add(attackName, m_magicBullet.GetComponent<MagicBullet>().HitInfo);
 
         // ƒnƒ“ƒhƒKƒ““o˜^
         attackName = "HandgunBullet";

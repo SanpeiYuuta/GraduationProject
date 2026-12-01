@@ -121,4 +121,9 @@ public class MagicBullet : NetworkBehaviour
         set { m_currentLaunchFlag = value; }
     }
 
+    public AttackDeta HitInfo
+    {
+        get { return m_hitInfo; }
+    }
+
 }
