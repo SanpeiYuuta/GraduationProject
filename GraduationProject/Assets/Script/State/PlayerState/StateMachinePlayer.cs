@@ -31,6 +31,9 @@ public class StateMachinePlayer : NetObjStateMachineBase
         AddState("MagicBulletShot", new MagicBulletShot(m_parentObject, cameraObject));
         // ƒnƒ“ƒhƒKƒ“˜‘Å‚¿UŒ‚
         AddState("HandgunHipShot", new HandgunHipShotState(m_parentObject, cameraObject));
+        // UŒ‚ƒqƒbƒg(‹ò‚ç‚¢)
+        AddState("Hit", new PlayerHitState(m_parentObject, cameraObject));
+        
         ChangeState("Walk");
     }
 

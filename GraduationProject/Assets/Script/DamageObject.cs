@@ -102,7 +102,7 @@ public class DamageObject : MonoBehaviour
             Debug.Log("ダメージを与えたい");
             // プレイヤーにダメージを与える処理をここに追加
             var player = other.gameObject.GetComponent<PlayerAvatar>();
-            player.DamegeRpc(m_hitInfo.attackName);
+            player.DamegeRpc(m_hitInfo.attackName, m_parentObj.transform.position);
         }
         else if(other.gameObject.tag == "PunchingBag")
         {

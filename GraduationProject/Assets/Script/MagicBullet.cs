@@ -106,7 +106,7 @@ public class MagicBullet : NetworkBehaviour
         {
             // プレイヤーにダメージを与える処理をここに追加
             var player = other.gameObject.GetComponent<PlayerAvatar>();
-            player.DamegeRpc(m_hitInfo.attackName); // ダメージを与える
+            player.DamegeRpc(m_hitInfo.attackName, transform.position); // ダメージを与える
         }
         else if (other.gameObject.tag == "PunchingBag")
         {
