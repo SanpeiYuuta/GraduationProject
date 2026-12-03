@@ -17,6 +17,7 @@ public class BattleUIManager : MonoBehaviour
     [SerializeField] GameObject m_reStartButton; // リスタート用のボタン
 
     [SerializeField] Image m_barrierEnergy; // バリア用のエネルギーゲージ
+    [SerializeField] Image m_sight; // 照準器
 
     private E_GamePhase m_gamePhase = E_GamePhase.None; // ゲームのフェーズ
     private E_GamePhase m_beforGamePhase = E_GamePhase.None; // 前フレームのゲームのフェーズ
@@ -34,8 +35,7 @@ public class BattleUIManager : MonoBehaviour
     {
         // ゲームのフェーズを取得する
         var gameObj = GameObject.Find("GameBattleManager(Clone)");
-
-        if (!m_gameBattleManager)
+        if (!gameObj)
         {
             Debug.Log("とおらない");
             return;
@@ -43,7 +43,7 @@ public class BattleUIManager : MonoBehaviour
 
         m_gameBattleManager = GameObject.Find("GameBattleManager(Clone)").GetComponent<GameBattleManager>();
         m_gamePhase = m_gameBattleManager.GetGamePhase();
-        //Debug.Log($"ゲームフェーズは{m_gamePhase}です。");
+        Debug.Log($"UIManagerから見てゲームフェーズは{m_gamePhase}です。");
 
         // フェーズの切り替わりを見る
         if(m_beforGamePhase != m_gamePhase)
@@ -52,6 +52,27 @@ public class BattleUIManager : MonoBehaviour
             UIActiveChange();
         }
 
+        //// プレイヤーの所持武器状況によるUIの表示変更
+        //var playerAvatar = m_player.GetComponent<PlayerAvatar>();
+
+        //int currentWeponNum = playerAvatar.GetPlayerLoadout().m_currentWeaponNum;
+        //var currentWepon = playerAvatar.GetPlayerLoadout().m_gearWeaponList[currentWeponNum];
+
+        //switch (currentWepon)
+        //{
+        //    case E_weapon.MagicBullet:
+        //    case E_weapon.Handgun:
+        //        m_sight.gameObject.SetActive(true);
+        //        break;
+        //    case E_weapon.Katana:
+        //    case E_weapon.Dagger:
+        //    case E_weapon.Greatsword:
+        //        m_sight.gameObject.SetActive(false);
+        //        break;
+        //    default:
+        //        m_sight.gameObject.SetActive(false);
+        //        break;
+        //}
 
     }
 

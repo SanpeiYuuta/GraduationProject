@@ -56,13 +56,14 @@ public class HandgunHipShotState : PlayerStateAttackBase
     protected override void AttackCollisionOccurs()
     {
         var playerPos = m_playerAvatar.transform.position;
+        playerPos.y += 0.6f;
         var playerForward = m_playerAvatar.transform.forward;
 
         // 攻撃(攻撃用レイ)を出す
         if (m_countAttackTime >= m_attackTimeMaxFirst && !m_attackCollisionFlag)
         {
             // プレイヤーの前方に攻撃用レイを出す
-            Debug.DrawRay(playerPos, playerForward * 10.0f, new Color(1.0f, 0.0f, 0.0f));
+            Debug.DrawRay(playerPos, playerForward * 10.0f, new Color(1.0f, 0.0f, 0.0f),3.0f);
             Ray attackRay = new Ray(playerPos, playerForward);
             float lenght = 10.0f;
 

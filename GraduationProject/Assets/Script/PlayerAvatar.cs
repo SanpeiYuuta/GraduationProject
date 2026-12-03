@@ -1,10 +1,7 @@
 using Fusion;
-using Photon.Realtime;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.Controls;
 
 // 武器を識別するためのenum
 public enum E_weapon
@@ -45,7 +42,7 @@ public class PlayerAvatar : NetworkBehaviour
 {
     // ステータス
     [Networked] public int m_hp { get; set; } = 3; // HP
-    private int m_maxHp = 3; // 最大HP
+    private int m_maxHp = 30; // 最大HP
 
     [SerializeField] float m_maxBarrierEnergy = 100.0f; // エネルギー
     private float m_currentBarrierEnergy = 100.0f; // 現在のエネルギー
@@ -61,9 +58,14 @@ public class PlayerAvatar : NetworkBehaviour
 
     [Networked] private Vector3 m_startPos { get; set; } // 初期位置
 
+    // 移動関係
     private float m_speed = 3.0f;
     private Vector3 m_moveVec = new Vector3(0.0f, 0.0f, 0.0f);
+    private Vector3 m_velocity = new Vector3(0.0f, 0.0f, 0.0f);
     private Quaternion m_rotation = Quaternion.Euler(0.0f, 0.0f, 0.0f);
+
+    // 前判定の接地判定
+    bool m_beforGroundFlag = false;
 
     [Networked] private int m_id { get; set; } = 0;
 
@@ -96,6 +98,9 @@ public class PlayerAvatar : NetworkBehaviour
     public bool m_dodgePressed = false;
     public bool m_dodgeReleased = false;
 
+    // 所持している魔法弾配列
+    private List<NetworkObject> m_magics = new List<NetworkObject>();
+
     // カメラ追従フラグ
     private bool m_cameraFllow = false;
 
@@ -116,8 +121,6 @@ public class PlayerAvatar : NetworkBehaviour
     // 前フレームに押していたボタンのベクトル
     Vector2 m_beforPlayerWeaponChangeVec = Vector2.zero;
 
-    // 攻撃用のステートマシン
-    //private StateMachineShot m_stateMachineAttack;
     // バトルマネージャー
     [SerializeField] private GameBattleManager m_battleManager;
 
@@ -135,7 +138,6 @@ public class PlayerAvatar : NetworkBehaviour
 
         m_id = Runner.SessionInfo.PlayerCount;
 
-        //m_characterController = GetComponent<NetworkCharacterController>();
         m_animator = GetComponent<NetworkMecanimAnimator>();
 
         // アクションの取得
@@ -190,9 +192,6 @@ public class PlayerAvatar : NetworkBehaviour
         var view = GetComponent<PlayerAvatarView>();
         view.SetNickName(NickName.Value);
 
-        //// 攻撃用のステートマシン作成
-        //m_stateMachineAttack = new StateMachineShot(Object, m_bullet);
-
         // 行動用のステートマシン作成
         m_stateMachinePlayer = new StateMachinePlayer(Object, m_camera);
 
@@ -212,6 +211,10 @@ public class PlayerAvatar : NetworkBehaviour
 
         // バリア取得
         m_barrier = transform.Find("Barrier").gameObject;
+
+        // ターゲットマネージャーに自分を登録する
+        var targetManagerObj = GameObject.Find("TargetListManager");
+        targetManagerObj.GetComponent<TargetListManager>().AddMagicTargets(Object.gameObject);
     }
 
     // これがフォトンのビヘイビアにとってのUpdate()
@@ -270,23 +273,62 @@ public class PlayerAvatar : NetworkBehaviour
             }
         }
 
+        // 接地処理
+        var groundFlag = GetComponent<GroundCheck>().GroundFlag;
+
+        // 接地判定が変わった時処理
+        if (groundFlag != m_beforGroundFlag)
+        {
+            if (groundFlag)
+            {
+                m_velocity.y = 0.0f;
+            }
+
+            m_beforGroundFlag = groundFlag;
+        }
+
+        // 減速処理
+        if (!groundFlag)
+        {
+            // 空中にいるとき
+            float gravity = -6.8f;
+            m_velocity.y += gravity * delta;
+
+            // 空気抵抗
+            float airResistance = -3.0f;
+            m_velocity.x += m_velocity.x * airResistance * delta;
+            m_velocity.z += m_velocity.z * airResistance * delta;
+
+            // ずっと移動しないように
+            if (Mathf.Abs(m_velocity.x) < 0) m_velocity.x = 0;
+            if (Mathf.Abs(m_velocity.z) < 0) m_velocity.z = 0;
+
+            //Debug.Log("Y移動：" + m_velocity.y);
+        }
+        else if (groundFlag)
+        {
+            //Debug.Log("地面に立っている");
+
+            // 摩擦でスピードが減っていく
+            float friction = -3.0f;
+            m_velocity.x += m_velocity.x * friction * delta;
+            m_velocity.z += m_velocity.z * friction * delta;
+
+            // ずっと移動しないように
+            if (Mathf.Abs(m_velocity.x) < 0.01f) m_velocity.x = 0;
+            if (Mathf.Abs(m_velocity.z) < 0.01f) m_velocity.z = 0;
+        }
+
         // 移動反映
-        transform.position += m_moveVec * delta;
+        transform.position += (m_moveVec + m_velocity) * delta;
         transform.rotation = m_rotation;
 
         // アニメーション
         var animator = m_animator.Animator;
-        //var grounded = m_characterController.Grounded;
-        //var vy = m_characterController.Velocity.y;
         Vector2 animationMove = new Vector2(m_moveVec.x, m_moveVec.z);
         animator.SetFloat("Speed", animationMove.magnitude * 50.0f);
-        //animator.SetBool("Jump", !grounded && vy > 4.0f);
-        //animator.SetBool("Grounded", grounded);
-        //animator.SetBool("FreeFall", !grounded && vy < -4.0f);
-        //animator.SetFloat("MotionSpeed", 1.0f);
 
         // ステートマシンの更新
-        //m_stateMachineAttack.OnUpdate();
         m_stateMachinePlayer.OnUpdate();
     }
 
@@ -429,6 +471,13 @@ public class PlayerAvatar : NetworkBehaviour
         set { m_moveValue = value; }
     }
 
+    // 衝撃ベクトル
+    public Vector3 Velocity
+    {
+        get { return m_velocity; }
+        set { m_velocity = value; }
+    }
+
     // 移動方向の角度
     public float playerAngle
     {
@@ -441,6 +490,13 @@ public class PlayerAvatar : NetworkBehaviour
     {
         get { return m_canDodgeFlag; }
         set { m_canDodgeFlag = value; }
+    }
+
+    // 魔法弾のリスト
+    public List<NetworkObject> Magics
+    {
+        get { return m_magics; }
+        set { m_magics = value; }
     }
 
     // バリアの表示状態のゲッタ
@@ -477,6 +533,12 @@ public class PlayerAvatar : NetworkBehaviour
         get { return m_cameraFllow; }
     }
 
+    // アニメーター
+    public NetworkMecanimAnimator Animator
+    {
+        get { return m_animator; }
+    }
+
     // 装備の初期化
     private void StartWeapon()
     {
@@ -492,7 +554,7 @@ public class PlayerAvatar : NetworkBehaviour
 
     // 攻撃を受けるときの関数
     [Rpc(RpcSources.All,RpcTargets.StateAuthority)]
-    public void DamegeRpc(string attackName)
+    public void DamegeRpc(string attackName,Vector3 hitPos)
     {
         // 攻撃マネージャー取得 このエラー確認方法はよろしくないので修正する予定
         var attackManagerObj = GameObject.Find("AttackManager");
@@ -520,7 +582,24 @@ public class PlayerAvatar : NetworkBehaviour
             }
         }
 
+        // ダメージ反映
         m_hp -= attackDeta.attackPower;
+
+        // PlayerHitStateにキャストできなかったら無視
+        var state = m_stateMachinePlayer.GetState("Hit");
+        PlayerHitState playerHitState = state as PlayerHitState;
+        if (playerHitState == null)
+        {
+            Debug.LogError("取得したステートがPlayerHitStateに変換できませんでした");
+            return;
+        }
+
+        // ステートを変更する前に必要な情報だけ渡しておく
+        playerHitState.AttackPos = hitPos;
+        playerHitState.AttackName = attackName;
+
+        // ヒット時のステートに遷移(魔法弾所持時に魔法弾の行方が分からず困ったことになる)
+        m_stateMachinePlayer.ChangeState("Hit");
     }
 
     // プレイヤーの装備ゲッタ

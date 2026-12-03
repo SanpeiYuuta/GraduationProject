@@ -112,8 +112,8 @@ public class CameraMoveVer2 : MonoBehaviour
             // 中心点からrangeの数値分距離を離す
             m_cameraObject.GetComponent<Transform>().position = originPos + m_differenceVec;
 
-            m_atPos = m_originObject.transform.position;
-            m_cameraObject.transform.LookAt(m_atPos + m_pushAt);
+            m_atPos = m_originObject.transform.position + m_pushAt;
+            m_cameraObject.transform.LookAt(m_atPos);
         }
 
         //スティックの押し込みでPlayerの向いている方向に回り込む

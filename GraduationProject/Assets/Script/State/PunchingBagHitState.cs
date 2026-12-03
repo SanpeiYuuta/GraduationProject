@@ -1,3 +1,5 @@
+using Fusion;
+using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 /// <summary>
@@ -24,7 +26,10 @@ public class PunchingBagHitState : PunchingBagBaseState
     private Vector3 m_parentPos;
     // 攻撃オブジェクト座標
     private Vector3 m_attackPos;
-    
+
+    // 魔法弾
+    private List<NetworkObject> m_magics = new List<NetworkObject>();
+
     public PunchingBagHitState(GameObject parentObject):base(parentObject)
     {
 
@@ -121,5 +126,11 @@ public class PunchingBagHitState : PunchingBagBaseState
     {
         set { m_attackPos = value; }
         get { return m_attackPos; }
+    }
+
+    public List<NetworkObject> Magics
+    {
+        set { m_magics = value; }
+        get { return m_magics; }
     }
 }

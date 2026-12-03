@@ -26,6 +26,7 @@ public class PlayerStateAttackThird : PlayerStateAttackBase
 
         // ここでSEを鳴らす
         // アニメーションを再生する
+        m_playerAvatar.Animator.Animator.SetBool("AttackThirdFlag", true);
     }
 
     public override void OnUpdate()
@@ -33,6 +34,7 @@ public class PlayerStateAttackThird : PlayerStateAttackBase
         base.OnUpdate();
 
         m_countAttackTime += m_deltaTime;
+        m_playerAvatar.Animator.Animator.SetBool("AttackFlag", false);
 
         var attackManager = GameObject.Find("AttackManager").GetComponent<AttackManager>();
 
@@ -43,6 +45,13 @@ public class PlayerStateAttackThird : PlayerStateAttackBase
         NextState();
         // 入力初期化
         m_playerAvatar.ResetInputDetas();
+    }
+
+    public override void OnExit()
+    {
+        base.OnExit();
+        // リセット
+        m_playerAvatar.Animator.Animator.SetBool("AttackThirdFlag", false);
     }
 
     // 攻撃コリジョン発生
@@ -65,6 +74,10 @@ public class PlayerStateAttackThird : PlayerStateAttackBase
         if (m_countAttackTime >= m_attackTimeMax)
         {
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Walk");
+
+            // 攻撃アニメーション終了フラグを立てる
+            m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
+            m_playerAvatar.Animator.Animator.SetBool("KatanaFlag", false);
         }
     }
 }

@@ -23,7 +23,7 @@ public class GreatswordThird : PlayerStateAttackBase
         // ここでSEを鳴らす
 
         // アニメーションを再生する
-
+        m_playerAvatar.Animator.Animator.SetBool("AttackThirdFlag", true);
     }
 
     public override void OnUpdate()
@@ -44,6 +44,9 @@ public class GreatswordThird : PlayerStateAttackBase
     public override void OnExit()
     {
         base.OnExit();
+
+        // リセット
+        m_playerAvatar.Animator.Animator.SetBool("AttackThirdFlag", false);
     }
 
     // 攻撃コリジョン発生
@@ -67,6 +70,10 @@ public class GreatswordThird : PlayerStateAttackBase
         if (m_countAttackTime >= m_attackTimeMax)
         {
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Walk");
+
+            // 攻撃が終わったことによるフラグを立てる
+            m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
+            m_playerAvatar.Animator.Animator.SetBool("GreateswordFlag", false);
         }
     }
 }

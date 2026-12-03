@@ -26,6 +26,10 @@ public class PunchingBag : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        // ターゲットマネージャーに自分を登録する
+        var targetManagerObj = GameObject.Find("TargetListManager");
+        targetManagerObj.GetComponent<TargetListManager>().AddMagicTargets(gameObject);
+
         // 子オブジェクト取得
         m_totalDamageText = transform.Find("TotalDamageText").gameObject;
         m_currentDamageText = transform.Find("CurrentDamageText").gameObject;
@@ -94,7 +98,7 @@ public class PunchingBag : MonoBehaviour
             //m_velocity.y = 0.0f;
         }
 
-        Debug.Log("接地フラグ：" + groundFlag);
+        //Debug.Log("接地フラグ：" + groundFlag);
         //Debug.Log(m_velocity);
 
         // 移動
