@@ -56,7 +56,7 @@ public class GameBattleManager : NetworkBehaviour
     // Update is called once per frame
     public override void FixedUpdateNetwork()
     {
-        Debug.Log("現在のフェーズは" + m_gamePhase);
+        //Debug.Log("現在のフェーズは" + m_gamePhase);
 
         // 戦闘人数に満たしていない時は処理しない
         if (m_playerObjects.Count < m_maxPlayerNum) return;

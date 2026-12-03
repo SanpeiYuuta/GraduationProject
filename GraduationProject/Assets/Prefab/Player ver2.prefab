@@ -344,9 +344,9 @@ MonoBehaviour:
   Animator: {fileID: 6363303663428759549}
   ApplyTiming: 2
   SyncSettings: 79
-  StateHashes: 000000008a18fce4b9abd9d3i
+  StateHashes: 000000008a18fce4b9abd9d3c2f58f78ba4b8719i
   TriggerHashes: 00000000i
-  TotalWords: 2
+  TotalWords: 3
 --- !u!114 &3646145965776697088
 MonoBehaviour:
   m_ObjectHideFlags: 0

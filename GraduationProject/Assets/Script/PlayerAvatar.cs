@@ -42,7 +42,7 @@ public class PlayerAvatar : NetworkBehaviour
 {
     // ステータス
     [Networked] public int m_hp { get; set; } = 3; // HP
-    private int m_maxHp = 3; // 最大HP
+    private int m_maxHp = 30; // 最大HP
 
     [SerializeField] float m_maxBarrierEnergy = 100.0f; // エネルギー
     private float m_currentBarrierEnergy = 100.0f; // 現在のエネルギー
@@ -527,6 +527,12 @@ public class PlayerAvatar : NetworkBehaviour
     public bool CameraFllow
     {
         get { return m_cameraFllow; }
+    }
+
+    // アニメーター
+    public NetworkMecanimAnimator Animator
+    {
+        get { return m_animator; }
     }
 
     // 装備の初期化

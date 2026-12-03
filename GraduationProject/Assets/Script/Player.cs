@@ -3,7 +3,7 @@ using UnityEngine;
 /// プレイヤーの基盤処理(ネットワークで同期させなくても良い処理をここに入れておく)
 /// </summary>
 
-public class Player : MonoBehaviour
+public class Player : Actor
 {
     private PlayerAvatar m_avatar;
 
@@ -12,14 +12,18 @@ public class Player : MonoBehaviour
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    protected override void Start()
     {
-        
+        base.Start();
+
+        m_actorTags.Add("CanLockOnTarget"); // ロックオン対象にするタグを追加
     }
 
     // Update is called once per frame
-    void Update()
+    protected override void Update()
     {
+        base.Update();
+
         m_avatar = GetComponent<PlayerAvatar>();
 
         // HP更新

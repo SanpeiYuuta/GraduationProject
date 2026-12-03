@@ -94,7 +94,7 @@ public class PunchingBag : MonoBehaviour
             //m_velocity.y = 0.0f;
         }
 
-        Debug.Log("接地フラグ：" + groundFlag);
+        //Debug.Log("接地フラグ：" + groundFlag);
         //Debug.Log(m_velocity);
 
         // 移動
