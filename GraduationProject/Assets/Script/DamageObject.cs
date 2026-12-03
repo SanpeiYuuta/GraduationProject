@@ -1,4 +1,5 @@
 using Fusion;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public enum AttackType
@@ -103,6 +104,8 @@ public class DamageObject : MonoBehaviour
             // プレイヤーにダメージを与える処理をここに追加
             var player = other.gameObject.GetComponent<PlayerAvatar>();
             player.DamegeRpc(m_hitInfo.attackName, m_parentObj.transform.position);
+            // テスト用にプレイヤーのセレクトビルボードを表示する
+            player.transform.Find("SelectBillboard").gameObject.SetActive(true);
         }
         else if(other.gameObject.tag == "PunchingBag")
         {

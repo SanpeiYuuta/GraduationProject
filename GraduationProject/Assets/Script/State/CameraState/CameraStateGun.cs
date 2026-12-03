@@ -25,8 +25,8 @@ public class CameraStateGun : CameraStateBase
         UpdetaDefaultVec();
 
         var cameraGunPos = new Vector3();
-        cameraGunPos.x += Mathf.Cos(m_rad + 90.0f * Mathf.Deg2Rad) * 1.2f;
-        cameraGunPos.z += Mathf.Sin(m_rad + 90.0f * Mathf.Deg2Rad) * 1.2f;
+        cameraGunPos.x += Mathf.Cos(m_rad + 90.0f * Mathf.Deg2Rad) * 0.8f;
+        cameraGunPos.z += Mathf.Sin(m_rad + 90.0f * Mathf.Deg2Rad) * 0.8f;
 
         var cameraPushVec = m_cameraDefaultVec + cameraGunPos;
 

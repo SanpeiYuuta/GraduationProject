@@ -71,6 +71,8 @@ public class PlayerStateWalk : PlayerStateBase
                     // –‚–@’e”­ŽË
                     m_playerAvatar.GetStateMachinePlayer().ChangeState("MagicBulletShot");
                 }
+
+                var mainCamera = m_camera.GetComponent<Camera>().transform;
                 break;
         }
 

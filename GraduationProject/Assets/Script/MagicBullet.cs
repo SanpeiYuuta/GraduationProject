@@ -135,6 +135,9 @@ public class MagicBullet : NetworkBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        // 自分が発射したオブジェクトには当たらないようにする
+        if (other.gameObject == m_parentObj.gameObject) return;
+
         // トリガーに入ったオブジェクトがプレイヤーかどうかを判定
         if (other.gameObject.tag == "Player")
         {

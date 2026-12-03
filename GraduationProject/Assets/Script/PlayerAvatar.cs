@@ -211,6 +211,10 @@ public class PlayerAvatar : NetworkBehaviour
 
         // バリア取得
         m_barrier = transform.Find("Barrier").gameObject;
+
+        // ターゲットマネージャーに自分を登録する
+        var targetManagerObj = GameObject.Find("TargetListManager");
+        targetManagerObj.GetComponent<TargetListManager>().AddMagicTargets(Object.gameObject);
     }
 
     // これがフォトンのビヘイビアにとってのUpdate()
