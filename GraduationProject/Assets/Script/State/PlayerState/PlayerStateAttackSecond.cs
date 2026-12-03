@@ -8,7 +8,7 @@ public class PlayerStateAttackSecond : PlayerStateAttackBase
 {
     public PlayerStateAttackSecond(NetworkObject parentObject,GameObject cameraObject) : base(parentObject, cameraObject)
     {
-        m_attackTimeMax = 0.8f; // 全体の攻撃時間
+        m_attackTimeMax = 1.0f; // 全体の攻撃時間
         m_attackTimeMaxFirst = 0.3f; // 一撃目を放つ攻撃時間
         m_startAttackTime = 0.2f; // 攻撃発生時間
         m_graceTimeNextAttack = 0.4f; // 次の攻撃ボタン受付時間
@@ -28,7 +28,7 @@ public class PlayerStateAttackSecond : PlayerStateAttackBase
         // ここでSEを鳴らす
 
         // アニメーションを再生する
-
+        m_playerAvatar.Animator.Animator.SetBool("AttackSecondFlag", true);
     }
 
     public override void OnUpdate()
@@ -53,6 +53,9 @@ public class PlayerStateAttackSecond : PlayerStateAttackBase
     public override void OnExit()
     {
         base.OnExit();
+
+        // リセット
+        m_playerAvatar.Animator.Animator.SetBool("AttackSecondFlag", false);
     }
 
     // 攻撃コリジョン発生
@@ -77,21 +80,29 @@ public class PlayerStateAttackSecond : PlayerStateAttackBase
         if (attackAction.pressed) m_isNextAttack = true;
 
         //次のステートに遷移する
-        if (m_isNextAttack && m_countAttackTime >= m_graceTimeNextAttack)
-        {
-            m_playerAvatar.GetStateMachinePlayer().ChangeState("AttackThird");
-        }
-        else if (dodgeAction.pressed && m_countAttackTime >= m_graceTimeNextAttack) // 回避状態移行
+        if (dodgeAction.pressed && m_countAttackTime >= m_graceTimeNextAttack) // 回避状態移行
         {
             if (!m_playerAvatar.CanDodgeFlag) return;
 
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Dodge");
             m_playerAvatar.CanDodgeFlag = false;
+
+            // 攻撃アニメーション終了フラグを立てる
+            m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
+            m_playerAvatar.Animator.Animator.SetBool("KatanaFlag", false);
+        }
+        else if (m_isNextAttack && m_countAttackTime >= m_graceTimeNextAttack) // 次の攻撃に遷移する
+        {
+            m_playerAvatar.GetStateMachinePlayer().ChangeState("AttackThird");
         }
         else if (m_countAttackTime >= m_attackTimeMax)
         {
             // 攻撃が一定時間過ぎたら元のステートに戻る
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Walk");
+
+            // 攻撃アニメーション終了フラグを立てる
+            m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
+            m_playerAvatar.Animator.Animator.SetBool("KatanaFlag", false);
         }
 
     }

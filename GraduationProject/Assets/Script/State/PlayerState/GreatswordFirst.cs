@@ -19,9 +19,13 @@ public class GreatswordFirst : PlayerStateAttackBase
         m_countAttackTime = 0;
         m_attackCollisionFlag = false;
         m_isNextAttack = false;
-        
+
         // ここでSEを鳴らす
+
         // アニメーションを再生する
+        m_playerAvatar.Animator.Animator.SetBool("AttackFlag", true);
+        m_playerAvatar.Animator.Animator.SetBool("GreateswordFlag", true);
+        m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", false);
     }
 
     public override void OnUpdate()
@@ -46,6 +50,9 @@ public class GreatswordFirst : PlayerStateAttackBase
     public override void OnExit()
     {
         base.OnExit();
+
+        // リセット
+        m_playerAvatar.Animator.Animator.SetBool("AttackFlag", false);
     }
 
     // 攻撃コリジョン発生
@@ -70,21 +77,28 @@ public class GreatswordFirst : PlayerStateAttackBase
         if (attackAction.pressed) m_isNextAttack = true;
 
         //次のステートに遷移する
-        if (m_isNextAttack && m_countAttackTime >= m_graceTimeNextAttack)
-        {
-            m_playerAvatar.GetStateMachinePlayer().ChangeState("GreatswordSecond");
-        }
-        else if (dodgeAction.pressed && m_countAttackTime >= m_graceTimeNextAttack) // 回避状態移行
+        if (dodgeAction.pressed && m_countAttackTime >= m_graceTimeNextAttack) // 回避状態移行
         {
             if (!m_playerAvatar.CanDodgeFlag) return;
 
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Dodge");
             m_playerAvatar.CanDodgeFlag = false;
+
+            // 攻撃アニメーション終了フラグを立てる
+            m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
+        }
+        else if (m_isNextAttack && m_countAttackTime >= m_graceTimeNextAttack)
+        {
+            m_playerAvatar.GetStateMachinePlayer().ChangeState("GreatswordSecond");
         }
         else if (m_countAttackTime >= m_attackTimeMax)
         {
             // 攻撃が一定時間過ぎたら元のステートに戻る
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Walk");
+
+            // 攻撃が終わったことによるフラグを立てる
+            m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
+            m_playerAvatar.Animator.Animator.SetBool("GreateswordFlag", false);
         }
     }
 

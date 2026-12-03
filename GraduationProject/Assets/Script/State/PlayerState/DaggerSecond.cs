@@ -25,7 +25,7 @@ public class DaggerSecond : PlayerStateAttackBase
         // ここでSEを鳴らす
 
         // アニメーションを再生する
-
+        m_playerAvatar.Animator.Animator.SetBool("AttackSecondFlag", true);
     }
 
     public override void OnUpdate()
@@ -50,6 +50,9 @@ public class DaggerSecond : PlayerStateAttackBase
     public override void OnExit()
     {
         base.OnExit();
+
+        // リセット
+        m_playerAvatar.Animator.Animator.SetBool("AttackSecondFlag", false);
     }
 
     // 攻撃コリジョン発生
@@ -84,11 +87,18 @@ public class DaggerSecond : PlayerStateAttackBase
 
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Dodge");
             m_playerAvatar.CanDodgeFlag = false;
+
+            // 攻撃アニメーション終了フラグを立てる
+            m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
         }
         else if (m_countAttackTime >= m_attackTimeMax)
         {
             // 攻撃が一定時間過ぎたら元のステートに戻る
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Walk");
+
+            // 攻撃が終わったことによるフラグを立てる
+            m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
+            m_playerAvatar.Animator.Animator.SetBool("DaggerFlag", false);
         }
 
     }

@@ -23,7 +23,9 @@ public class DaggerFirst : PlayerStateAttackBase
         // ここでSEを鳴らす
 
         // アニメーションを再生する
-
+        m_playerAvatar.Animator.Animator.SetBool("AttackFlag", true);
+        m_playerAvatar.Animator.Animator.SetBool("DaggerFlag", true);
+        m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", false);
     }
 
     public override void OnUpdate()
@@ -43,6 +45,13 @@ public class DaggerFirst : PlayerStateAttackBase
         m_playerAvatar.MoveVec = default;
         // 入力初期化
         m_playerAvatar.ResetInputDetas();
+    }
+
+    public override void OnExit()
+    {
+        base.OnExit();
+        // リセット
+        m_playerAvatar.Animator.Animator.SetBool("AttackFlag", false);
     }
 
     protected override void AttackCollisionOccurs()
@@ -75,11 +84,18 @@ public class DaggerFirst : PlayerStateAttackBase
 
             m_parentObject.GetComponent<PlayerAvatar>().GetStateMachinePlayer().ChangeState("Dodge");
             m_playerAvatar.CanDodgeFlag = false;
+
+            // 攻撃アニメーション終了フラグを立てる
+            m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
         }
         else if (m_countAttackTime >= m_attackTimeMax)
         {
             // 攻撃が一定時間過ぎたら元のステートに戻る
             m_parentObject.GetComponent<PlayerAvatar>().GetStateMachinePlayer().ChangeState("Walk");
+
+            // 攻撃が終わったことによるフラグを立てる
+            m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
+            m_playerAvatar.Animator.Animator.SetBool("DaggerFlag", false);
         }
     }
 

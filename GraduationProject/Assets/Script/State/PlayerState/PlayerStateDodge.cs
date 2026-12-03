@@ -1,11 +1,11 @@
 using Fusion;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class PlayerStateDodge : PlayerStateBase
 {
     private float m_countDodgeTime = 0.0f; // 回避のカウント時間
-
-    float m_startTotalAngle; // 回避開始時の移動方向の角度
+    private float m_startTotalAngle; // 回避開始時の移動方向の角度
 
     public PlayerStateDodge(NetworkObject networkObject, GameObject cameraObject):base(networkObject,cameraObject)
     {
@@ -37,7 +37,7 @@ public class PlayerStateDodge : PlayerStateBase
         var dodgeTimeEnd = Mathf.PI / 2;
         if (m_countDodgeTime > dodgeTimeEnd)
         {
-            m_parentObject.GetComponent<PlayerAvatar>().GetStateMachinePlayer().ChangeState("Walk");
+            m_playerAvatar.GetStateMachinePlayer().ChangeState("Walk");
             return;
         }
 

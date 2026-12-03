@@ -1,4 +1,5 @@
 using Fusion;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using static Unity.Collections.Unicode;
@@ -7,6 +8,8 @@ using static Unity.Collections.Unicode;
 /// </summary>
 public class StateShot : PlayerStateAttackBase
 {
+    List<GameObject> m_magics = new List<GameObject>();
+
     // コンストラクタ
     public StateShot(NetworkObject parentObject, GameObject cameraObject) : base(parentObject,cameraObject)
     {
@@ -46,52 +49,6 @@ public class StateShot : PlayerStateAttackBase
         // 入力初期化
         m_playerAvatar.ResetInputDetas();
 
-
-        //// 魔弾を発射する処理をここに書く
-        ////if (m_attackAction.IsPressed())
-        ////{
-        ////    // 流石に冗長過ぎるので、後々攻撃判定用のオブジェクトを生成するスクリプトを作る予定
-        ////    var bullet = m_parentObject.GetComponent<PlayerAvatar>().Runner.Spawn
-        ////        (m_bullet, m_parentObject.transform.position + m_parentObject.transform.forward * 1.0f + new Vector3(0.0f, 1.0f, 0.0f), m_parentObject.transform.rotation);
-
-        ////    // 親オブジェクトを魔弾に渡す
-        ////    bullet.GetComponent<MagicBullet>().SetParentObj(m_parentObject);
-        ////}
-
-        //if(m_attackAction.IsPressed())
-        //{
-        //    m_currentAttack = true;
-        //}
-        //else
-        //{
-        //    m_currentAttack = false;
-        //}
-
-        //if (m_currentAttack != m_beforeAttack)
-        //{
-        //    // 攻撃
-        //    if (m_currentAttack)
-        //    {
-        //        var attackManager = GameObject.Find("AttackManager").GetComponent<AttackManager>();
-        //        Vector3 spawnPos = m_parentObject.transform.position + m_parentObject.transform.forward * 1.0f + new Vector3(0.0f, 1.0f, 0.0f);
-        //        attackManager.CreateBulletObjectNetwork("MagicBullet",m_parentObject, spawnPos);
-
-        //        //var runner = m_parentObject.GetComponent<PlayerAvatar>().Runner;
-
-        //        //// 流石に冗長過ぎるので、後々攻撃判定用のオブジェクトを生成するスクリプトを作る予定
-        //        //var bullet = m_parentObject.GetComponent<PlayerAvatar>().Runner.Spawn
-        //        //    (m_bullet, m_parentObject.transform.position + m_parentObject.transform.forward * 1.0f + new Vector3(0.0f, 1.0f, 0.0f));
-
-        //        //// 親オブジェクトを魔弾に渡す
-        //        //bullet.GetComponent<MagicBullet>().SetParentObj(m_parentObject);
-        //    }
-        //    else if (!m_currentAttack)
-        //    {
-        //        m_currentAttack = false;
-        //    }
-
-        //    m_beforeAttack = m_currentAttack; // フラグを更新
-        //}
     }
 
     public override void OnExit()
@@ -114,6 +71,17 @@ public class StateShot : PlayerStateAttackBase
         }
     }
 
+    // 魔法弾発射
+    protected void MagicShot()
+    {
+        // 発射されるのを待つ魔法弾を全て放つ
+        foreach(var magic in m_magics)
+        {
+            var magicBullet = magic.GetComponent<MagicBullet>();
+            magicBullet.LaunchFlag = MagicBulletPhase.Launch;
+        }
+    }
+
     // ステート移行処理
     protected override void NextState()
     {
@@ -122,5 +90,12 @@ public class StateShot : PlayerStateAttackBase
         {
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Walk");
         }
+    }
+
+    // 魔法弾の情報を受け取る
+    public List<GameObject> Magics
+    {
+        get { return m_magics; }
+        set { m_magics = value; }
     }
 }
