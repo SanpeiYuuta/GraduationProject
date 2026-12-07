@@ -161,6 +161,13 @@ public class PlayerStateWalk : PlayerStateBase
                 break;
         }
 
+        // デバック用に向いている方向をレイで表示する
+        var parentPos = m_parentObject.transform.position;
+        parentPos.y += 0.6f;
+        var cameraAtPos = m_camera.GetComponent<CameraMoveVer2>().AtPos;
+        var rayDirection = (cameraAtPos - parentPos).normalized;
+        Debug.DrawRay(parentPos, rayDirection * 10.0f, new Color(1.0f, 1.0f, 0.0f), 0.1f);
+
         //移動処理
         UpdetaPos();
         // 移動反映
