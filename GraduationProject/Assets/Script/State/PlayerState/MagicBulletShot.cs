@@ -9,6 +9,9 @@ public class MagicBulletShot : PlayerStateBase
 {
     List<NetworkObject> m_magics = new List<NetworkObject>();
 
+    // 魔法弾の対象(ターゲット)
+    private GameObject m_targetObj = null;
+
     // 魔法弾を放つための情報
     float m_countTime = 0.0f;
     float m_shotTime = 0.5f;
@@ -64,15 +67,39 @@ public class MagicBulletShot : PlayerStateBase
     // 魔法弾発射
     protected void MagicShot()
     {
-        // 発射されるのを待つ魔法弾を全て放つ
-        foreach (var magic in m_magics)
+        // ターゲットがいるかどうかで発射する魔法弾の挙動を変える
+        if (m_targetObj)
         {
-            var magicBullet = magic.GetComponent<MagicBullet>();
-            magicBullet.LaunchFlag = MagicBulletPhase.Launch;
+            // ターゲットがいる場合はターゲットに向かって魔法弾を発射する
+            foreach (var magic in m_magics)
+            {
+                var magicBullet = magic.GetComponent<MagicBullet>();
+                magicBullet.SetTargetObj(m_targetObj);
+                magicBullet.LaunchFlag = MagicBulletPhase.TargetLaunch;
+            }
+
+            // ターゲットの情報をクリアする
+            m_targetObj = null;
+        }
+        else if(!m_targetObj)
+        {
+            // ターゲットがいない場合はプレイヤーの前方に向かって魔法弾を発射する
+            foreach (var magic in m_magics)
+            {
+                var magicBullet = magic.GetComponent<MagicBullet>();
+                magicBullet.LaunchFlag = MagicBulletPhase.Launch;
+            }
         }
 
         // 魔法弾の情報をクリアする
         m_playerAvatar.Magics.Clear();
+    }
+
+    // 魔法弾の対象(ターゲット)を設定する
+    public GameObject TargetObj
+    {
+        set { m_targetObj = value; }
+        get { return m_targetObj; }
     }
 
     // 魔法弾の情報を受け取る

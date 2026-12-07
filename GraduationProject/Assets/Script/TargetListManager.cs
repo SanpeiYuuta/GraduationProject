@@ -18,7 +18,7 @@ public class TargetListManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Debug.Log($"魔法攻撃対象の数は{m_magicTargets.Count}です。");
+        //Debug.Log($"魔法攻撃対象の数は{m_magicTargets.Count}です。");
     }
 
     // 魔法攻撃対象を追加するメソッド
