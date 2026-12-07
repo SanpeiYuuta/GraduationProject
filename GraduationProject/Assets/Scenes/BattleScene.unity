@@ -3117,12 +3117,12 @@ GameObject:
   - component: {fileID: 1188429621}
   - component: {fileID: 1188429622}
   m_Layer: 0
-  m_Name: DownArrowVer1.1_0
+  m_Name: SelectBillboard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1188429620
 Transform:
   m_ObjectHideFlags: 0

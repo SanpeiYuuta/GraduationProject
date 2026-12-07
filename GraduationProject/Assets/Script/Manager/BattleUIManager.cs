@@ -43,7 +43,7 @@ public class BattleUIManager : MonoBehaviour
 
         m_gameBattleManager = GameObject.Find("GameBattleManager(Clone)").GetComponent<GameBattleManager>();
         m_gamePhase = m_gameBattleManager.GetGamePhase();
-        Debug.Log($"UIManagerから見てゲームフェーズは{m_gamePhase}です。");
+        //Debug.Log($"UIManagerから見てゲームフェーズは{m_gamePhase}です。");
 
         // フェーズの切り替わりを見る
         if(m_beforGamePhase != m_gamePhase)

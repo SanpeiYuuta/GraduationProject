@@ -5,7 +5,7 @@ using UnityEngine.UIElements;
 
 public class PlayerStateWalk : PlayerStateBase
 {
-    float m_speed = 3.0f;
+    private float m_speed = 3.0f;
 
     // 1fでの移動ベクトル
     protected Vector3 m_move;
@@ -14,7 +14,9 @@ public class PlayerStateWalk : PlayerStateBase
     protected bool m_magicFlag = false;
 
     // 生成された魔法弾配列
-    List<NetworkObject> m_magics = new List<NetworkObject>();
+    private List<NetworkObject> m_magics = new List<NetworkObject>();
+    // 魔法弾のターゲット対象
+    private GameObject m_targetObj = null;
 
     public PlayerStateWalk(NetworkObject parentObject,GameObject cameraObject) : base(parentObject, cameraObject)
     {
@@ -60,6 +62,70 @@ public class PlayerStateWalk : PlayerStateBase
 
             // 魔法弾所持
             case true:
+
+                // 魔法弾のターゲットになるオブジェクトが居るか確認(関数化必須)//
+
+                // 魔法弾のターゲットになりえるオブジェクト達を取得
+                var targetCandidates = GameObject.Find("TargetListManager").GetComponent<TargetListManager>().GetMagicTargets();
+                var cameraPos = m_camera.GetComponent<Camera>().transform;
+                // 実際に向いているカメラの方向ベクトル
+                var cameraForward = cameraPos.forward;
+
+                // 一番近いターゲットの方向ベクトル差
+                Vector3 minDirectionVec = new Vector3(99999999, 99999999, 99999999);
+                float maxDot = 0;
+                GameObject targetObj = null;
+                // ターゲット候補に出来る最大の内積の値
+                float dotThreshold = 0.975f;
+
+                // ターゲット候補の中から一番近いターゲットを探している
+                foreach (var targetCandidate in targetCandidates)
+                {
+                    // 距離ベクトル計算
+                    var distanceVec = targetCandidate.transform.position - cameraPos.position;
+                    // 方向ベクトル計算
+                    var directionVec = distanceVec.normalized;
+                    // カメラの向きとターゲットの方向ベクトルの内積を計算
+                    float dot = Vector3.Dot(cameraForward, directionVec);
+                    dot = Mathf.Abs(dot) - dotThreshold;
+                    //Debug.Log("dot: " + (Mathf.Abs(dot) - dotThreshold));
+
+                    // 自分自身はターゲット候補にしない
+                    if (targetCandidate == m_parentObject.gameObject) continue;
+                    Debug.Log("dot: " + dot);
+                    // 内積が最大値を超えていたらターゲット候補にはならない
+                    if (dot <= 0) continue;
+
+
+                    // 内積を比較し一番近いターゲットを探す
+                    if (dot > maxDot)
+                    {
+                        Debug.Log("一番近いターゲット見つけたよ");
+                        maxDot = dot;
+                        targetObj = targetCandidate;
+                    }
+                }
+
+                // ターゲット対象更新
+                if (m_targetObj != targetObj)
+                {
+                    Debug.Log("対象更新");
+                    // 以前のターゲットが存在する場合、選択ビルボードを非表示にする
+                    if (m_targetObj)
+                    {
+                        m_targetObj.transform.Find("SelectBillboard").gameObject.SetActive(false);
+                    }
+
+                    // ターゲット更新
+                    m_targetObj = targetObj;
+                    // 新しいターゲットが存在する場合、選択ビルボードを表示する
+                    if (targetObj)
+                    {
+                        m_targetObj.transform.Find("SelectBillboard").gameObject.SetActive(true);
+                    }
+                }
+                //
+
                 if (dodgeInputDeta.pressed && avater.CanDodgeFlag) // 回避状態移行
                 {
                     var stateMachine = m_playerAvatar.GetStateMachinePlayer();
@@ -68,11 +134,30 @@ public class PlayerStateWalk : PlayerStateBase
                 }
                 else if (attackAction.pressed) // 攻撃状態移行
                 {
+                    // ステートマシン取得
+                    var stateMachine = m_playerAvatar.GetStateMachinePlayer();
+                    var magicBulletShotState = stateMachine.GetState("MagicBulletShot");
+                    MagicBulletShot magicBulletShot = magicBulletShotState as MagicBulletShot;
+
+                    if (magicBulletShot == null)
+                    {
+                        Debug.LogError("MagicBulletShotステートにキャストできませんでした");
+                        return;
+                    }
+
+                    magicBulletShot.TargetObj = m_targetObj;  // ターゲットオブジェクトを設定
+
+                    // ステート移動する前にリセットする
+                    if (m_targetObj)
+                    {
+                        m_targetObj.transform.Find("SelectBillboard").gameObject.SetActive(false);
+                        m_targetObj = null;
+                    }
+
                     // 魔法弾発射
                     m_playerAvatar.GetStateMachinePlayer().ChangeState("MagicBulletShot");
                 }
 
-                var mainCamera = m_camera.GetComponent<Camera>().transform;
                 break;
         }
 
