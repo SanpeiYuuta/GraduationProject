@@ -161,13 +161,6 @@ public class PlayerStateWalk : PlayerStateBase
                 break;
         }
 
-        // デバック用に向いている方向をレイで表示する
-        var parentPos = m_parentObject.transform.position;
-        parentPos.y += 0.6f;
-        var cameraAtPos = m_camera.GetComponent<CameraMoveVer2>().AtPos;
-        var rayDirection = (cameraAtPos - parentPos).normalized;
-        Debug.DrawRay(parentPos, rayDirection * 10.0f, new Color(1.0f, 1.0f, 0.0f), 0.1f);
-
         //移動処理
         UpdetaPos();
         // 移動反映
@@ -197,16 +190,17 @@ public class PlayerStateWalk : PlayerStateBase
         // カメラ追従フラグ取得
         bool camerafllow = m_playerAvatar.CameraFllow;
 
-        // 左スティックを動かしていなかったら移動処理をしない
-        if (controllerVec == Vector2.zero)
-        {
-            m_move = Vector2.zero;
-            return;
-        }
+        //// 左スティックを動かしていなかったら移動処理をしない
+        //if (controllerVec == Vector2.zero)
+        //{
+        //    m_move = Vector2.zero;
+        //    return;
+        //}
 
         switch (camerafllow)
         {
             case false:
+                Debug.Log("カメラの追従無し");
                 if (dashAction.IsPressed() && controllerVec != new Vector2(0.0f, 0.0f))
                 {
                     // ダッシュ用のスピードの調整したのち移動更新
@@ -223,8 +217,14 @@ public class PlayerStateWalk : PlayerStateBase
                     direction = Quaternion.Euler(0.0f, (m_totalAngle * Mathf.Rad2Deg) + 90.0f, 0.0f);
                     m_playerAvatar.Rotation = direction;
                 }
+                else if(controllerVec == new Vector2(0.0f, 0.0f))
+                {
+                    m_move = Vector2.zero;
+                }
                 break;
             case true:
+                Debug.Log("カメラの追従あり");
+
                 if (controllerVec != new Vector2(0.0f, 0.0f))
                 {
                     float totalSpeed = 0.0f;
@@ -236,9 +236,46 @@ public class PlayerStateWalk : PlayerStateBase
                     // 徒歩用のスピードの調整したのち移動更新
                     m_move = m_directionVec * totalSpeed;
 
-                    direction = Quaternion.Euler(0.0f, cameraRot.y, 0.0f);
-                    m_playerAvatar.Rotation = direction;
+
                 }
+                else if (controllerVec == new Vector2(0.0f, 0.0f))
+                {
+                    m_move = Vector2.zero;
+                }
+
+
+                // デバック用に向いている方向をレイで表示する
+                GunnerRay();
+                //var parentPos = m_parentObject.transform.position;
+                //parentPos.y += 0.6f;
+                //var cameraAtPos = m_camera.GetComponent<CameraMoveVer2>().AtPos;
+                //var rayDirection = (cameraAtPos - parentPos).normalized;
+                //Debug.DrawRay(parentPos, rayDirection * 10.0f, new Color(1.0f, 1.0f, 0.0f), 0.1f);
+
+
+                //// 今撃ったら当たるのが分かるようにUIを変える
+                //var uiManager = GameObject.Find("BattleUIManager").GetComponent<BattleUIManager>();
+                //Ray ray = new Ray(parentPos, rayDirection);
+
+                //// これ毎フレーム読んでいるんであんまりかも
+                //RaycastHit hit;
+                //if (Physics.Raycast(ray, out hit))
+                //{
+                //    var hitObj = hit.collider.gameObject;
+                //    if (hitObj.tag == "PunchingBag")
+                //    {
+                //        // レティクルの色を変える
+                //        uiManager.SightColorChange(true);
+                //    }
+                //}
+                //else
+                //{
+                //    // レティクルの色を元に戻す
+                //    uiManager.SightColorChange(false);
+                //}
+
+                direction = Quaternion.Euler(0.0f, cameraRot.y, 0.0f);
+                m_playerAvatar.Rotation = direction;
                 break;
         }
     }
@@ -272,6 +309,56 @@ public class PlayerStateWalk : PlayerStateBase
             default:
                 break;
         }
+    }
+
+    // ガンナー用のレイ処理
+    protected void GunnerRay()
+    {
+        // デバック用に向いている方向をレイで表示する
+        var parentPos = m_parentObject.transform.position;
+        parentPos.y += 0.6f;
+        var cameraAtPos = m_camera.GetComponent<CameraMoveVer2>().AtPos;
+        var rayDirection = (cameraAtPos - parentPos).normalized;
+        Debug.DrawRay(parentPos, rayDirection * 10.0f, new Color(1.0f, 1.0f, 0.0f), 0.1f);
+
+
+        // 今撃ったら当たるのが分かるようにUIを変える
+        var uiManager = GameObject.Find("BattleUIManager").GetComponent<BattleUIManager>();
+        Ray ray = new Ray(parentPos, rayDirection);
+
+        // これ毎フレーム読んでいるんであんまりかも
+        RaycastHit hit;
+        if (Physics.Raycast(ray, out hit))
+        {
+            var hitObj = hit.collider.gameObject;
+            if (hitObj.tag == "PunchingBag")
+            {
+                // レティクルの色を変える
+                uiManager.SightColorChange(true);
+            }
+            else if (hitObj == m_parentObject)
+            {
+                // レティクルの色を元に戻す
+                uiManager.SightColorChange(false);
+            }
+            else if (hitObj.tag == "Player")
+            {
+                // レティクルの色を変える
+                uiManager.SightColorChange(true);
+            }
+            else
+            {
+                // レティクルの色を元に戻す
+                uiManager.SightColorChange(false);
+            }
+        }
+        else
+        {
+            // レティクルの色を元に戻す
+            uiManager.SightColorChange(false);
+        }
+
+
     }
 
     // 魔法を出現させながら歩くかのフラグのゲッタセッタ
