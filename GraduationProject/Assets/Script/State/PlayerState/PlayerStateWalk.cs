@@ -246,34 +246,6 @@ public class PlayerStateWalk : PlayerStateBase
 
                 // デバック用に向いている方向をレイで表示する
                 GunnerRay();
-                //var parentPos = m_parentObject.transform.position;
-                //parentPos.y += 0.6f;
-                //var cameraAtPos = m_camera.GetComponent<CameraMoveVer2>().AtPos;
-                //var rayDirection = (cameraAtPos - parentPos).normalized;
-                //Debug.DrawRay(parentPos, rayDirection * 10.0f, new Color(1.0f, 1.0f, 0.0f), 0.1f);
-
-
-                //// 今撃ったら当たるのが分かるようにUIを変える
-                //var uiManager = GameObject.Find("BattleUIManager").GetComponent<BattleUIManager>();
-                //Ray ray = new Ray(parentPos, rayDirection);
-
-                //// これ毎フレーム読んでいるんであんまりかも
-                //RaycastHit hit;
-                //if (Physics.Raycast(ray, out hit))
-                //{
-                //    var hitObj = hit.collider.gameObject;
-                //    if (hitObj.tag == "PunchingBag")
-                //    {
-                //        // レティクルの色を変える
-                //        uiManager.SightColorChange(true);
-                //    }
-                //}
-                //else
-                //{
-                //    // レティクルの色を元に戻す
-                //    uiManager.SightColorChange(false);
-                //}
-
                 direction = Quaternion.Euler(0.0f, cameraRot.y, 0.0f);
                 m_playerAvatar.Rotation = direction;
                 break;
