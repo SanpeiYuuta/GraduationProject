@@ -37,7 +37,7 @@ public class BattleUIManager : MonoBehaviour
         var gameObj = GameObject.Find("GameBattleManager(Clone)");
         if (!gameObj)
         {
-            Debug.Log("‚Æ‚¨‚ç‚È‚¢");
+            //Debug.Log("‚Æ‚¨‚ç‚È‚¢");
             return;
         }
 

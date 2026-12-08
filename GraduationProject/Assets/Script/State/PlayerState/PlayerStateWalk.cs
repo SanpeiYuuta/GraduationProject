@@ -200,7 +200,7 @@ public class PlayerStateWalk : PlayerStateBase
         switch (camerafllow)
         {
             case false:
-                Debug.Log("カメラの追従無し");
+                //Debug.Log("カメラの追従無し");
                 if (dashAction.IsPressed() && controllerVec != new Vector2(0.0f, 0.0f))
                 {
                     // ダッシュ用のスピードの調整したのち移動更新

@@ -305,10 +305,9 @@ public class PlayerAvatar : NetworkBehaviour
 
             //Debug.Log("Y移動：" + m_velocity.y);
         }
-        else if (groundFlag)
+        else if (groundFlag) 
         {
-            //Debug.Log("地面に立っている");
-
+            // 接地しているとき
             // 摩擦でスピードが減っていく
             float friction = -3.0f;
             m_velocity.x += m_velocity.x * friction * delta;
@@ -317,10 +316,23 @@ public class PlayerAvatar : NetworkBehaviour
             // ずっと移動しないように
             if (Mathf.Abs(m_velocity.x) < 0.01f) m_velocity.x = 0;
             if (Mathf.Abs(m_velocity.z) < 0.01f) m_velocity.z = 0;
+
+            // 地面に立っているのでY座標は踏んでいる所の高さに合わせる(ここは先に更新しておく)
+            var groundCheck = GetComponent<GroundCheck>();
+            float elevation = groundCheck.Elevation; // 地面の高さ
+            var pos = transform.position;
+            pos.y = elevation + 1.0f;
+
+            float deadZone = 0.009f; // 誤差の範囲
+            if (Mathf.Abs(transform.position.y - pos.y) > deadZone)
+            {
+                transform.position = pos;
+            }
         }
 
         // 移動反映
-        transform.position += (m_moveVec + m_velocity) * delta;
+        UpdatePosition();
+        //transform.position += (m_moveVec + m_velocity) * delta;
         transform.rotation = m_rotation;
 
         // アニメーション
@@ -600,6 +612,46 @@ public class PlayerAvatar : NetworkBehaviour
 
         // ヒット時のステートに遷移(魔法弾所持時に魔法弾の行方が分からず困ったことになる)
         m_stateMachinePlayer.ChangeState("Hit");
+    }
+
+    // 位置更新
+    private void UpdatePosition()
+    {
+        float delta = Runner.DeltaTime; // ネットワークのデルタタイムを使用する
+
+        var addMoveVec = ((m_moveVec + m_velocity) * delta); // 今フレームの移動ベクトル
+        var addMoveDirection = addMoveVec.normalized; // 今フレームの方向ベクトル
+        float moveLenght = addMoveVec.magnitude; // 移動ベクトルの長さ
+
+        Debug.DrawRay(transform.position, addMoveVec, new Color(0.0f,0.0f,1.0f), 0.1f);
+        Ray moveRay = new Ray(transform.position, addMoveVec.normalized);
+
+        // 移動先に障害物があるか確認
+        RaycastHit rayHit;
+        if (Physics.Raycast(moveRay,out rayHit,moveLenght))
+        {
+            // 障害物があった場合,XZ平面の位置を障害物の位置に合わせる
+            var hitPos = rayHit.point;
+            var pos = transform.position;
+            var afterPos = pos + addMoveVec;
+
+            float modelRadius = 0.5f; // モデルの半径(正直みなし)
+            float moveDistance = Mathf.Max(0f,rayHit.distance - modelRadius); // 移動距離
+            transform.position += addMoveDirection * moveDistance; // 移動反映
+            float moveRemainder = moveLenght - moveDistance; // 移動残り距離
+
+            // ぶつかった障害物の面に沿って移動
+            var hitNormal = rayHit.normal;
+            var moveVecOnPlane = Vector3.ProjectOnPlane(addMoveDirection * moveRemainder, hitNormal); // 障害物の面に沿った移動ベクトル
+
+            transform.position += moveVecOnPlane; // 障害物の面に沿った移動を反映
+            return;
+        }
+        else
+        {
+            // 障害物がなかった場合
+            transform.position += addMoveVec;
+        }
     }
 
     // プレイヤーの装備ゲッタ
