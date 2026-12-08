@@ -37,7 +37,7 @@ public class BattleUIManager : MonoBehaviour
         var gameObj = GameObject.Find("GameBattleManager(Clone)");
         if (!gameObj)
         {
-            Debug.Log("とおらない");
+            //Debug.Log("とおらない");
             return;
         }
 
@@ -52,27 +52,27 @@ public class BattleUIManager : MonoBehaviour
             UIActiveChange();
         }
 
-        //// プレイヤーの所持武器状況によるUIの表示変更
-        //var playerAvatar = m_player.GetComponent<PlayerAvatar>();
+        // プレイヤーの所持武器状況によるUIの表示変更
+        var playerAvatar = m_player.GetComponent<PlayerAvatar>();
 
-        //int currentWeponNum = playerAvatar.GetPlayerLoadout().m_currentWeaponNum;
-        //var currentWepon = playerAvatar.GetPlayerLoadout().m_gearWeaponList[currentWeponNum];
+        int currentWeponNum = playerAvatar.GetPlayerLoadout().m_currentWeaponNum;
+        var currentWepon = playerAvatar.GetPlayerLoadout().m_gearWeaponList[currentWeponNum];
 
-        //switch (currentWepon)
-        //{
-        //    case E_weapon.MagicBullet:
-        //    case E_weapon.Handgun:
-        //        m_sight.gameObject.SetActive(true);
-        //        break;
-        //    case E_weapon.Katana:
-        //    case E_weapon.Dagger:
-        //    case E_weapon.Greatsword:
-        //        m_sight.gameObject.SetActive(false);
-        //        break;
-        //    default:
-        //        m_sight.gameObject.SetActive(false);
-        //        break;
-        //}
+        switch (currentWepon)
+        {
+            case E_weapon.Handgun:
+                m_sight.gameObject.SetActive(true);
+                break;
+            case E_weapon.Katana:
+            case E_weapon.Dagger:
+            case E_weapon.Greatsword:
+            case E_weapon.MagicBullet:
+                m_sight.gameObject.SetActive(false);
+                break;
+            default:
+                m_sight.gameObject.SetActive(false);
+                break;
+        }
 
     }
 
@@ -166,6 +166,19 @@ public class BattleUIManager : MonoBehaviour
                 break;
         }
 
+    }
+
+    // 今撃てば、当たるというのが分かるように照準器の色を変える
+    public void SightColorChange(bool isHit)
+    {
+        if (isHit)
+        {
+            m_sight.color = Color.red;
+        }
+        else
+        {
+            m_sight.color = Color.white;
+        }
     }
 
     // プレイヤーを設定するセッタ
