@@ -67,7 +67,7 @@ public class PunchingBag : MonoBehaviour
         if (!groundFlag)
         {
             // ‹ó’†‚É‚¢‚é‚Æ‚«
-            float gravity = -6.8f;
+            float gravity = -28.0f;
             m_velocity.y += gravity * delta;
 
             // ‹ó‹C’ïR

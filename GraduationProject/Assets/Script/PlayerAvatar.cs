@@ -291,7 +291,7 @@ public class PlayerAvatar : NetworkBehaviour
         if (!groundFlag)
         {
             // ‹ó’†‚É‚¢‚é‚Æ‚«
-            float gravity = -6.8f;
+            float gravity = -28.0f;
             m_velocity.y += gravity * delta;
 
             // ‹ó‹C’ïR
@@ -323,7 +323,7 @@ public class PlayerAvatar : NetworkBehaviour
             var pos = transform.position;
             pos.y = elevation + 1.0f;
 
-            float deadZone = 0.009f; // Œë·‚Ì”ÍˆÍ
+            float deadZone = 0.05f; // Œë·‚Ì”ÍˆÍ
             if (Mathf.Abs(transform.position.y - pos.y) > deadZone)
             {
                 transform.position = pos;

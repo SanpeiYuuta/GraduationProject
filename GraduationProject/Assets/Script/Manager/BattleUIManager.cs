@@ -82,7 +82,7 @@ public class BattleUIManager : MonoBehaviour
         switch (m_gamePhase)
         {
             case E_GamePhase.Preparation:
-                m_battlePreparation.gameObject.SetActive(true);
+                m_battlePreparation.gameObject.SetActive(false); // Šm”F‚Ì‚½‚ß‚ÌUI‚ð•\Ž¦‚µ‚Ä‚¢‚Ü‚¹‚ñŒã‚Åtrue‚É–ß‚µ‚Ü‚·
 
                 m_battleStartUI.gameObject.SetActive(false);
                 m_battleGameSetUI.gameObject.SetActive(false);
