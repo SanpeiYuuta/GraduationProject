@@ -623,7 +623,10 @@ public class PlayerAvatar : NetworkBehaviour
         var addMoveDirection = addMoveVec.normalized; // 今フレームの方向ベクトル
         float moveLenght = addMoveVec.magnitude; // 移動ベクトルの長さ
 
-        Debug.DrawRay(transform.position, addMoveVec, new Color(0.0f,0.0f,1.0f), 0.1f);
+        var playerPos = transform.position;
+        playerPos.y -= 0.5f; // プレイヤーの中心を下げる(そうしないと小さいオブジェクトにぶつかるってのができないので)
+
+        Debug.DrawRay(playerPos, addMoveVec, new Color(0.0f,0.0f,1.0f), 0.1f);
         Ray moveRay = new Ray(transform.position, addMoveVec.normalized);
 
         // 移動先に障害物があるか確認
