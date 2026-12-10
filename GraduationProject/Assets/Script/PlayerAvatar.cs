@@ -291,7 +291,7 @@ public class PlayerAvatar : NetworkBehaviour
         if (!groundFlag)
         {
             // 空中にいるとき
-            float gravity = -6.8f;
+            float gravity = -28.0f;
             m_velocity.y += gravity * delta;
 
             // 空気抵抗
@@ -323,7 +323,7 @@ public class PlayerAvatar : NetworkBehaviour
             var pos = transform.position;
             pos.y = elevation + 1.0f;
 
-            float deadZone = 0.009f; // 誤差の範囲
+            float deadZone = 0.05f; // 誤差の範囲
             if (Mathf.Abs(transform.position.y - pos.y) > deadZone)
             {
                 transform.position = pos;
@@ -623,7 +623,10 @@ public class PlayerAvatar : NetworkBehaviour
         var addMoveDirection = addMoveVec.normalized; // 今フレームの方向ベクトル
         float moveLenght = addMoveVec.magnitude; // 移動ベクトルの長さ
 
-        Debug.DrawRay(transform.position, addMoveVec, new Color(0.0f,0.0f,1.0f), 0.1f);
+        var playerPos = transform.position;
+        playerPos.y -= 0.5f; // プレイヤーの中心を下げる(そうしないと小さいオブジェクトにぶつかるってのができないので)
+
+        Debug.DrawRay(playerPos, addMoveVec, new Color(0.0f,0.0f,1.0f), 0.1f);
         Ray moveRay = new Ray(transform.position, addMoveVec.normalized);
 
         // 移動先に障害物があるか確認

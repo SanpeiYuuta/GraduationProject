@@ -707,7 +707,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GroundCheck
   m_parentObj: {fileID: 4063018937512179904}
-  m_lenght: 1
+  m_lenght: 1.2
 --- !u!1 &6352092946925368598
 GameObject:
   m_ObjectHideFlags: 0
