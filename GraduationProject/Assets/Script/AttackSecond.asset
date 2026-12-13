@@ -18,4 +18,4 @@ MonoBehaviour:
   hitStopTime: 0.1
   attackPower: 5
   knockbackForce: 1
-  knockbackDirection: {x: 0, y: 0, z: 1}
+  knockbackDirection: {x: 0, y: 1, z: 1}

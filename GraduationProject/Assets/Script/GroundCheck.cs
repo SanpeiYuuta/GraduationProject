@@ -14,6 +14,9 @@ public class GroundCheck : MonoBehaviour
     // 接地判定の方向ベクトル
     private Vector3 m_directionVec = new Vector3(0.0f, -1.0f, 0.0f);
 
+    // 地面の高さ
+    private float m_elevation;
+
     // 接地判定
     bool m_groundFlag = true;
 
@@ -41,12 +44,25 @@ public class GroundCheck : MonoBehaviour
         {
             // レイヒット時(地面に接地している)
             m_groundFlag = true;
+
+            //// 設置している間は、Y座標を地面の高さに合わせる
+            //var pos = transform.position;
+            //pos.y = rayHit.point.y;
+            //transform.position = pos;
+            //Debug.Log("地面のY座標：" + rayHit.point.y);
+            m_elevation = rayHit.point.y;
         }
         else
         {
             // 地面に接地していない時
             m_groundFlag = false;
         }
+    }
+
+    // 地面の高さのゲッタ
+    public float Elevation
+    {
+        get { return m_elevation; }
     }
 
     // 接地判定のゲッタ

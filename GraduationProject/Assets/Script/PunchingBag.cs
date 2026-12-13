@@ -67,7 +67,7 @@ public class PunchingBag : MonoBehaviour
         if (!groundFlag)
         {
             // 空中にいるとき
-            float gravity = -6.8f;
+            float gravity = -28.0f;
             m_velocity.y += gravity * delta;
 
             // 空気抵抗
@@ -93,6 +93,13 @@ public class PunchingBag : MonoBehaviour
             // ずっと移動しないように
             if (Mathf.Abs(m_velocity.x) < 0.01f) m_velocity.x = 0;
             if (Mathf.Abs(m_velocity.z) < 0.01f) m_velocity.z = 0;
+
+            // 地面に立っているのでY座標は踏んでいる所の高さに合わせる(ここは先に更新しておく)
+            var groundCheck = GetComponent<GroundCheck>();
+            float elevation = groundCheck.Elevation; // 地面の高さ
+            var pos = transform.position;
+            pos.y = elevation + 1.0f;
+            transform.position = pos;
 
             // 地面に立っているとき
             //m_velocity.y = 0.0f;
