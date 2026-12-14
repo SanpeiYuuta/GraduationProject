@@ -48,6 +48,11 @@ public class PlayerStateWalk : PlayerStateBase
         {
             // 魔法弾未所持
             case false:
+                var loadout = m_playerAvatar.GetPlayerLoadout();
+                var loadoutNum = loadout.m_currentWeaponNum;
+                var currentWeapon = loadout.m_gearWeaponList[loadoutNum];
+
+
                 if (dodgeInputDeta.pressed && avater.CanDodgeFlag) // 回避状態移行
                 {
                     var myState = m_playerAvatar.GetStateMachinePlayer();
@@ -58,6 +63,13 @@ public class PlayerStateWalk : PlayerStateBase
                 {
                     AttackStateChange();
                 }
+                else if (currentWeapon == E_weapon.AssaultRifle)// 銃系所持状態移行
+                {
+                    Debug.Log("アサルトライフル所持移行");
+                    var myState = m_playerAvatar.GetStateMachinePlayer();
+                    myState.ChangeState("AssaultRifleShot");
+                }
+
                 break;
 
             // 魔法弾所持
@@ -375,8 +387,6 @@ public class PlayerStateWalk : PlayerStateBase
             // レティクルの色を元に戻す
             uiManager.SightColorChange(false);
         }
-
-
     }
 
     // 魔法を出現させながら歩くかのフラグのゲッタセッタ

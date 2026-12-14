@@ -30,7 +30,14 @@ public class CameraMoveVer2 : MonoBehaviour
     Vector3 m_pushAt; // 注視点の差
 
     Vector3 m_atPos; // 注視点座標
+    Vector3 m_naturalAtPos; // 衝撃を受ける前の注視点座標
+    Vector3 m_inpactAtPos; // 衝撃追加ベクトル(注視点座標に追加する)
     Vector3 m_eyePos; // 位置座標
+
+    // 衝撃ベクトル(銃を撃った時に起きる)
+    float m_inpact; // 実際の衝撃
+    float m_addInpact; // 衝撃の加算値
+    bool m_inpactFlag = false; // 衝撃を受けているかどうかのフラグ
 
     // ステートマシン
     CameraStateMachine m_cameraStateMachine;
@@ -57,6 +64,7 @@ public class CameraMoveVer2 : MonoBehaviour
     {
         // 追跡対象がいなければ処理を行わない
         if (!m_originObject) return;
+        float deltaTime = Time.deltaTime;
 
         // プレイヤーの移動方法からカメラの配置変更します(ここの処理は関数化します)
         bool playerMoveType = m_originObject.GetComponent<PlayerAvatar>().CameraFllow;
@@ -103,7 +111,8 @@ public class CameraMoveVer2 : MonoBehaviour
             }
 
             m_atPos = m_originObject.transform.position + m_pushAt;
-            m_cameraObject.transform.LookAt(m_atPos);
+            m_naturalAtPos = m_originObject.transform.position + m_pushAt;
+            //m_cameraObject.transform.LookAt(m_atPos);
         }
         else
         {
@@ -113,8 +122,68 @@ public class CameraMoveVer2 : MonoBehaviour
             m_cameraObject.GetComponent<Transform>().position = originPos + m_differenceVec;
 
             m_atPos = m_originObject.transform.position + m_pushAt;
+            m_naturalAtPos = m_originObject.transform.position + m_pushAt;
+            //m_cameraObject.transform.LookAt(m_atPos);
+        }
+
+        if(m_inpactFlag)
+        {
+            //Debug.Log("衝撃きてるよ："+m_inpact);
+            // 衝撃ベクトルの加算値を計算
+            float deceleration = 20.0f; // 減速度
+            //float inpactSpeed = 3.0f;
+            m_addInpact = m_inpact * deltaTime;
+            m_inpact -= deceleration * deltaTime; // 加速度を減速させる
+            m_inpactAtPos.y += m_addInpact;
+
+            
+            Debug.Log("追加される衝撃：" + m_addInpact);
+            Debug.Log("現在の衝撃による差：" + m_inpactAtPos);
+            //// 反動上限
+            //if(m_inpactAtPos.y > 1)
+            //{
+            //    m_inpactAtPos.y = 1;
+            //}
+
+            //var test = m_atPos - m_naturalAtPos;
+            // 銃を撃ったことによる衝撃がなくなったら元の注視点に戻す
+            if (m_inpactAtPos.y <= 0)
+            {
+                Debug.Log("衝撃終了");
+                m_cameraObject.transform.LookAt(m_atPos);
+                m_inpactAtPos = default;
+                m_inpactFlag = false;
+            }
+            else if (m_inpactAtPos.y > 0)
+            {
+                m_atPos = m_naturalAtPos + m_inpactAtPos;
+                m_cameraObject.transform.LookAt(m_atPos);
+            }
+        }
+        else if(!m_inpactFlag)
+        {
+            Debug.Log("衝撃無し");
             m_cameraObject.transform.LookAt(m_atPos);
         }
+
+        //// 衝撃ベクトルの加算値を計算
+        //float deceleration = 1.0f; // 減速率
+        //m_addInpact = m_inpact * deltaTime;
+        //m_inpact -= deceleration * deltaTime; // 加速度を減速させる
+        //m_atPos.y += m_addInpact;
+        //var test = m_naturalAtPos - m_atPos;
+        //if(test.y <= 0)
+        //{
+        //    m_cameraObject.transform.LookAt(m_naturalAtPos);
+        //}
+        //else if(test.y > 0)
+        //{
+        //    m_cameraObject.transform.LookAt(m_atPos);
+        //}
+        //m_cameraObject.transform.LookAt(m_atPos);
+
+        
+
 
         //スティックの押し込みでPlayerの向いている方向に回り込む
         // MovePlayerAngle(); ←実装してないよ
@@ -242,5 +311,18 @@ public class CameraMoveVer2 : MonoBehaviour
         get { return m_speed; }
         set { m_speed = value; }
     }
+
+    // カメラの衝撃ベクトルのゲッタセッタ
+    public float Inpact
+    {
+        get { return m_inpact; }
+        set { m_inpact = value; m_inpactFlag = true; }
+    }
+
+    //// 射撃時処理
+    //public void GunShot(float inpact)
+    //{
+    //    m_inpact = inpact;
+    //}
 
 }

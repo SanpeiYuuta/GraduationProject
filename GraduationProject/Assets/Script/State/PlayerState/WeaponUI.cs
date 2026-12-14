@@ -10,6 +10,7 @@ public class WeaponUI : MonoBehaviour
     [SerializeField] Sprite m_greatsword; // 大剣アイコン
     [SerializeField] Sprite m_magicBullet; // 魔法弾アイコン
     [SerializeField] Sprite m_handgun; // ハンドガンアイコン
+    [SerializeField] Sprite m_assaultRifle; // アサルトライフルアイコン
 
     private NetworkObject m_player; // プレイヤー(自機)
 
@@ -58,7 +59,9 @@ public class WeaponUI : MonoBehaviour
             case E_weapon.Handgun:
                 image.sprite = m_handgun;
                 break;
-
+            case E_weapon.AssaultRifle:
+                image.sprite = m_assaultRifle;
+                break;
         }
         // 持っている武器に合わせてテキストも変える
         weponText.text = currentWeapon.ToString();

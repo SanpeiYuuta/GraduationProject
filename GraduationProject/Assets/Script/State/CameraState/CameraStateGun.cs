@@ -46,7 +46,7 @@ public class CameraStateGun : CameraStateBase
         m_stateAtPos.y = Mathf.Cos(m_radX) * m_pushMaxAtPos.y;
         m_stateAtPos.z = (Mathf.Sin(m_rad) * Mathf.Sin(m_radX) * m_pushMaxAtPos.z);
 
-        Debug.Log("デフォルト差：" + m_stateAtPos);
+        //Debug.Log("デフォルト差：" + m_stateAtPos);
         m_parentCamera.GetComponent<CameraMoveVer2>().PushAt = m_stateAtPos;
     }
 

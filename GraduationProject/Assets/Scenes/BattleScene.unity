@@ -1052,7 +1052,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraMoveVer2
   m_range: 5
-  m_speed: 1.2
+  m_speed: 3
   m_height: 5
   m_originObject: {fileID: 0}
   m_cameraObject: {fileID: 330585543}
@@ -1801,6 +1801,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: NetWorkManaegr
       objectReference: {fileID: 0}
+    - target: {fileID: 862812940137856185, guid: 5c1ef72426045964fb223289e4fa6fbf, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6653962518833132364, guid: 5c1ef72426045964fb223289e4fa6fbf, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.3444817
@@ -1966,6 +1970,7 @@ MonoBehaviour:
   m_greatsword: {fileID: -9137442606299063899, guid: 187944ca26a2e934ea9d24ce6dc29567, type: 3}
   m_magicBullet: {fileID: -8108961813772526043, guid: b88595750f0ff1843bd083885d0ccd17, type: 3}
   m_handgun: {fileID: 3491480325869660406, guid: ca151081f73a3554cb0523196f3a5f82, type: 3}
+  m_assaultRifle: {fileID: -1681100167034222153, guid: b2b82faababa893479cbd93e209adc27, type: 3}
 --- !u!1001 &669941863
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -578,17 +578,6 @@
                 },
                 {
                     "name": "",
-                    "id": "65173051-e72d-4f53-aa8f-389aad8ae1d2",
-                    "path": "<Mouse>/delta",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "CameraMove",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "e424c2c8-1b89-40aa-b185-3a64692a2166",
                     "path": "<Gamepad>/leftShoulder",
                     "interactions": "",

@@ -58,8 +58,8 @@ public class CameraStateBase : StateBase
 
         // カメラ移動アクションを取得
         m_cameraMove = InputSystem.actions.FindAction("CameraMove");
-        m_range = 5.0f;
-        m_height = 5.0f;
+        m_range = 3.0f;
+        m_height = 6.0f;
         m_limitRadX = new Vector2(60.0f * Mathf.Deg2Rad, 120.0f * Mathf.Deg2Rad); // radX制限決める
 
         m_rad = m_parentCamera.GetComponent<CameraMoveVer2>().rad;

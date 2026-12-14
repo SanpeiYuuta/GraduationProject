@@ -11,7 +11,8 @@ public enum E_weapon
     Dagger,
     Greatsword,
     MagicBullet,
-    Handgun
+    Handgun,
+    AssaultRifle
 }
 
 // 入力についてのデータ構造
@@ -562,6 +563,7 @@ public class PlayerAvatar : NetworkBehaviour
         m_playerLoadout.m_gearWeaponList.Add(E_weapon.Greatsword);
         m_playerLoadout.m_gearWeaponList.Add(E_weapon.MagicBullet);
         m_playerLoadout.m_gearWeaponList.Add(E_weapon.Handgun);
+        m_playerLoadout.m_gearWeaponList.Add(E_weapon.AssaultRifle);
     }
 
     // 攻撃を受けるときの関数

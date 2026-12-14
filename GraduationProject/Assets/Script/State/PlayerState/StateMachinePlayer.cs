@@ -31,6 +31,8 @@ public class StateMachinePlayer : NetObjStateMachineBase
         AddState("MagicBulletShot", new MagicBulletShot(m_parentObject, cameraObject));
         // ハンドガン腰打ち攻撃
         AddState("HandgunHipShot", new HandgunHipShotState(m_parentObject, cameraObject));
+        // アサルトライフル
+        AddState("AssaultRifleShot", new AssaultRifleShotState(m_parentObject, cameraObject));
         // 攻撃ヒット(喰らい)
         AddState("Hit", new PlayerHitState(m_parentObject, cameraObject));
         
