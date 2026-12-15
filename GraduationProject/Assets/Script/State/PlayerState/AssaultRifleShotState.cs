@@ -263,7 +263,7 @@ public class AssaultRifleShotState : PlayerStateAttackBase
             }
 
             // ƒJƒƒ‰‚ÌÕŒ‚‚ğ“n‚·
-            float inpact = 2.0f;
+            float inpact = 80.0f;
             var cameraMove = m_camera.GetComponent<CameraMoveVer2>();
             cameraMove.Inpact = inpact;
 

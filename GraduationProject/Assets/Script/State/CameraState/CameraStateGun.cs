@@ -42,6 +42,7 @@ public class CameraStateGun : CameraStateBase
 
         // レイ関係
         //m_stateAtPos = playerPos;
+        Debug.Log("ステート内のradX:" + m_radX);
         m_stateAtPos.x = (Mathf.Cos(m_rad) * Mathf.Sin(m_radX) * m_pushMaxAtPos.x);
         m_stateAtPos.y = Mathf.Cos(m_radX) * m_pushMaxAtPos.y;
         m_stateAtPos.z = (Mathf.Sin(m_rad) * Mathf.Sin(m_radX) * m_pushMaxAtPos.z);

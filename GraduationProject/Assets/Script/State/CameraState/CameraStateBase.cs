@@ -70,6 +70,10 @@ public class CameraStateBase : StateBase
     {
         base.OnUpdate();
 
+        // カメラ本体のradとradXを取得
+        m_radX = m_parentCamera.GetComponent<CameraMoveVer2>().RadX;
+        m_rad = m_parentCamera.GetComponent<CameraMoveVer2>().rad;
+
         var cameraMove = m_parentCamera.GetComponent<CameraMoveVer2>();
 
         //スティックの傾きによって角度を追加する

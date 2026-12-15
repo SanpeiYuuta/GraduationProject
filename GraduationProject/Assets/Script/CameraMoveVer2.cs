@@ -32,10 +32,12 @@ public class CameraMoveVer2 : MonoBehaviour
     Vector3 m_atPos; // 注視点座標
     Vector3 m_naturalAtPos; // 衝撃を受ける前の注視点座標
     Vector3 m_inpactAtPos; // 衝撃追加ベクトル(注視点座標に追加する)
+    float m_addInpactPitch; // 衝撃によるピッチの加算値
     Vector3 m_eyePos; // 位置座標
 
     // 衝撃ベクトル(銃を撃った時に起きる)
     float m_inpact; // 実際の衝撃
+    float m_lastInpact; // 前回の衝撃
     float m_addInpact; // 衝撃の加算値
     bool m_inpactFlag = false; // 衝撃を受けているかどうかのフラグ
 
@@ -130,15 +132,24 @@ public class CameraMoveVer2 : MonoBehaviour
         {
             //Debug.Log("衝撃きてるよ："+m_inpact);
             // 衝撃ベクトルの加算値を計算
-            float deceleration = 20.0f; // 減速度
+            float deceleration = 8.0f; // 減速度
             //float inpactSpeed = 3.0f;
             m_addInpact = m_inpact * deltaTime;
-            m_inpact -= deceleration * deltaTime; // 加速度を減速させる
-            m_inpactAtPos.y += m_addInpact;
+            m_inpact = 0.0f; // 衝撃は一度だけ
+            //m_inpact -= deceleration * deltaTime; // 加速度を減速させる
+            m_addInpactPitch += m_addInpact;
 
-            
+            // ピッチ移動の上限を決める
+            if (m_addInpactPitch > 0.5f)
+            {
+                m_addInpactPitch = 0.5f;
+            }
+            //m_inpactAtPos.y += m_addInpact;
+
+
             Debug.Log("追加される衝撃：" + m_addInpact);
-            Debug.Log("現在の衝撃による差：" + m_inpactAtPos);
+            Debug.Log("移動するピッチ:" + m_addInpactPitch);
+            //Debug.Log("現在の衝撃による差：" + m_inpactAtPos);
             //// 反動上限
             //if(m_inpactAtPos.y > 1)
             //{
@@ -147,18 +158,25 @@ public class CameraMoveVer2 : MonoBehaviour
 
             //var test = m_atPos - m_naturalAtPos;
             // 銃を撃ったことによる衝撃がなくなったら元の注視点に戻す
-            if (m_inpactAtPos.y <= 0)
+            if (m_addInpactPitch <= -0.0f)
             {
                 Debug.Log("衝撃終了");
-                m_cameraObject.transform.LookAt(m_atPos);
-                m_inpactAtPos = default;
+                //m_cameraObject.transform.LookAt(m_atPos);
+                //m_inpactAtPos = default;
+                m_addInpactPitch = 0.0f;
                 m_inpactFlag = false;
             }
-            else if (m_inpactAtPos.y > 0)
+            else if (m_addInpactPitch > -0.0f)
             {
-                m_atPos = m_naturalAtPos + m_inpactAtPos;
+                //m_atPos = m_naturalAtPos + m_inpactAtPos;
+                m_radX += m_addInpactPitch * Mathf.Deg2Rad;
                 m_cameraObject.transform.LookAt(m_atPos);
+
+                // 視点移動減速
+                m_addInpactPitch -= deceleration * deltaTime;
             }
+
+            Debug.Log("m_radX：" + m_radX);
         }
         else if(!m_inpactFlag)
         {
@@ -316,7 +334,7 @@ public class CameraMoveVer2 : MonoBehaviour
     public float Inpact
     {
         get { return m_inpact; }
-        set { m_inpact = value; m_inpactFlag = true; }
+        set { m_inpact = value; m_inpactFlag = true; m_lastInpact = value; }
     }
 
     //// 射撃時処理
