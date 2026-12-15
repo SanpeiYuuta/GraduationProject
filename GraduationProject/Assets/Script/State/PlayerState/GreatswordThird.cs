@@ -7,10 +7,10 @@ public class GreatswordThird : PlayerStateAttackBase
 
     public GreatswordThird(NetworkObject parentObject, GameObject cameraObject) : base(parentObject, cameraObject)
     {
-        m_attackTimeMax = 1.2f; // ‘S‘Ì‚ÌUŒ‚ŠÔ
-        m_attackTimeMaxFirst = 0.6f; // ˆêŒ‚–Ú‚ğ•ú‚ÂUŒ‚ŠÔ
+        m_attackTimeMax = 1.0f; // ‘S‘Ì‚ÌUŒ‚ŠÔ
+        m_attackTimeMaxFirst = 0.4f; // ˆêŒ‚–Ú‚ğ•ú‚ÂUŒ‚ŠÔ
         m_startAttackTime = 0.4f; // UŒ‚”­¶ŠÔ
-        m_graceTimeNextAttack = 0.6f; // Ÿ‚ÌUŒ‚ƒ{ƒ^ƒ“ó•tŠÔ
+        //m_graceTimeNextAttack = 0.6f; // Ÿ‚ÌUŒ‚ƒ{ƒ^ƒ“ó•tŠÔ
     }
 
     public override void OnEnter()
