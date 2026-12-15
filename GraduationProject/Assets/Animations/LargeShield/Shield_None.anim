@@ -1,0 +1,5568 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Shield_None
+  serializedVersion: 8
+  m_Legacy: 0
+  m_Compressed: 0
+  m_UseHighQualityCurve: 0
+  m_RotationCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0, y: 0, z: 0, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.078845076, y: -0.03485887, z: -0.014353906, w: 0.9961738}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.07636751, y: -0.27721322, z: 0.051281422, w: 0.9563948}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.0363866, y: -0.08922232, z: 0.026114542, w: 0.9950042}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.036746457, y: -0.08791968, z: 0.031742267, w: 0.9949434}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: -0.00000036366683, y: 0.0000042985826, z: 0.000028064736, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: -0.3576001, y: 0.54277486, z: -0.096158475, w: 0.7538376}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.011897763, y: -0.14185902, z: 0.043510325, w: 0.98885864}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.32366997, y: 0.28908634, z: 0.20010066, w: 0.8784228}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: -0.00000024169108, y: -0.0000011561998, z: -0.00000055690305, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.026647322, y: -0.59903574, z: -0.16587247, w: 0.7829}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.2170002, y: -0.3885332, z: 0.01511693, w: 0.8953907}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0, y: -0.000000031402312, z: 0, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0, y: 0, z: 0, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0, y: 0, z: 0, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0, y: 0, z: 0, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0, y: 0, z: 0, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334, w: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: -0.009911584, y: 0.4523946, z: 0.017963832}
+        inSlope: {x: -0.000013751783, y: 0, z: 0}
+        outSlope: {x: -0.000013751783, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: -0.15277453, y: -0.47259262, z: -0.16336448}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.05927255, y: 0.47351772, z: -0.05291664}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: -0.006458293, y: -0.0054844567, z: 0.04132687}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: -0.064597316, y: -0.02603688, z: -0.016906325}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: -0.03713017, y: 0, z: -0.00021664468}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.04147034, y: -0.021996262, z: 0.01900009}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.05244954, y: 0, z: -4.440892e-18}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1.0876198, y: 1.0876198, z: 1.0876198}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+  m_FloatCurves:
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: pCube50
+    classID: 25
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: pCube50/pCube34
+    classID: 25
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: pCube50/pCube35Shape
+    classID: 25
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: pCube50/pCube49
+    classID: 25
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: pCube50/pCube4_pCube45_pCube45_pCube45
+    classID: 25
+    script: {fileID: 0}
+    flags: 0
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 3274236858
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3469038855
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 338661099
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 804115003
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3532950611
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 904138407
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2866372060
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2877332228
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 957678975
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3469038855
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3274236858
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 1400210225
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 1907054902
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2870460258
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 61434249
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 1015897271
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3379565642
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3176319380
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2449171662
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 338661099
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 804115003
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3532950611
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 904138407
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2866372060
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2877332228
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 957678975
+      attribute: 2
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3469038855
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3274236858
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 1400210225
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 1907054902
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2870460258
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 61434249
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 1015897271
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3379565642
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3176319380
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2449171662
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 338661099
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 804115003
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 3532950611
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 904138407
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2866372060
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2877332228
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 957678975
+      attribute: 3
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2451692657
+      attribute: 3305885265
+      script: {fileID: 0}
+      typeID: 25
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 1889637855
+      attribute: 3305885265
+      script: {fileID: 0}
+      typeID: 25
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 2702423238
+      attribute: 3305885265
+      script: {fileID: 0}
+      typeID: 25
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 1095860133
+      attribute: 3305885265
+      script: {fileID: 0}
+      typeID: 25
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    - serializedVersion: 2
+      path: 1257211605
+      attribute: 3305885265
+      script: {fileID: 0}
+      typeID: 25
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 0
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves:
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: pCube50
+    classID: 25
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: pCube50/pCube34
+    classID: 25
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: pCube50/pCube35Shape
+    classID: 25
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: pCube50/pCube49
+    classID: 25
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: pCube50/pCube4_pCube45_pCube45_pCube45
+    classID: 25
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.009911584
+        inSlope: -0.000013751783
+        outSlope: -0.000013751783
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.4523946
+        inSlope: -0.00004062222
+        outSlope: -0.00004062222
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.017963832
+        inSlope: 0.0000102614695
+        outSlope: 0.0000102614695
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.15277453
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.47259262
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.16336448
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.05927255
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.47351772
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.05291664
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.006458293
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.0054844567
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.04132687
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.064597316
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.02603688
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.016906325
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.03713017
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.00021664468
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.04147034
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.021996262
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.01900009
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.05244954
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -4.440892e-18
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1.0876198
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1.0876198
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1.0876198
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalScale.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.078845076
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.03485887
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.014353906
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.9961738
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.07636751
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.27721322
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.051281422
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.9563948
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.0363866
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.08922232
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.026114542
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.9950042
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.036746457
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.08791968
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.031742267
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.9949434
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.00000036366683
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.0000042985826
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.000028064736
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.3576001
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.54277486
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.096158475
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.7538376
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.011897763
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.14185902
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.043510325
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.98885864
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.32366997
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.28908634
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.20010066
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.8784228
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.00000024169108
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.0000011561998
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.00000055690305
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.026647322
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.59903574
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.16587247
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.7829
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.2170002
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.3885332
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.01511693
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.8953907
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.000000031402312
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalRotation.w
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  m_EulerEditorCurves:
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 8.979791
+        inSlope: 26.96333
+        outSlope: 26.96333
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -4.1635857
+        inSlope: 94.40751
+        outSlope: 94.40751
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -1.9781251
+        inSlope: 32.196888
+        outSlope: 32.196888
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 10.049954
+        inSlope: 3.912745
+        outSlope: 3.912745
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -32.043232
+        inSlope: 0.56799966
+        outSlope: 0.56799966
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 3.2457743
+        inSlope: 3.5200927
+        outSlope: 3.5200927
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 4.420148
+        inSlope: 12.233302
+        outSlope: 12.233302
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -10.147143
+        inSlope: 1.5928293
+        outSlope: 1.5928293
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 2.6142144
+        inSlope: 8.716687
+        outSlope: 8.716687
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 4.5140076
+        inSlope: 14.027003
+        outSlope: 14.027003
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -9.971277
+        inSlope: 0.32469702
+        outSlope: 0.32469702
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 3.2606559
+        inSlope: -2.4090567
+        outSlope: -2.4090567
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.00004168697
+        inSlope: -0.00037399316
+        outSlope: -0.00037399316
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.00049258006
+        inSlope: 0.001913254
+        outSlope: 0.001913254
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.0032159814
+        inSlope: 0.009983531
+        outSlope: 0.009983531
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -25.770021
+        inSlope: -100.30373
+        outSlope: -100.30373
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 80.086754
+        inSlope: -175.30283
+        outSlope: -175.30283
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -36.302616
+        inSlope: 77.459526
+        outSlope: 77.459526
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 2.0559316
+        inSlope: 1.3642411
+        outSlope: 1.3642411
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -16.242403
+        inSlope: -6.678047
+        outSlope: -6.678047
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 4.745432
+        inSlope: -10.918707
+        outSlope: -10.918707
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 26.932816
+        inSlope: -83.556595
+        outSlope: -83.556595
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 45.639824
+        inSlope: -23.446907
+        outSlope: -23.446907
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 37.172554
+        inSlope: -117.95551
+        outSlope: -117.95551
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.000027695829
+        inSlope: -0.000007580818
+        outSlope: -0.000007580818
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.0001324907
+        inSlope: -0.000012998673
+        outSlope: -0.000012998673
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.00006381635
+        inSlope: 0.000007471856
+        outSlope: 0.000007471856
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -9.032966
+        inSlope: 0.000017934768
+        outSlope: 0.000017934768
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -73.475845
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -17.17618
+        inSlope: 0.0000051242196
+        outSlope: 0.0000051242196
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 23.599854
+        inSlope: -518.93774
+        outSlope: -518.93774
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -48.77451
+        inSlope: -508.51395
+        outSlope: -508.51395
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -8.886167
+        inSlope: -649.4431
+        outSlope: -649.4431
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0.0000035984397
+        inSlope: 0.000009667449
+        outSlope: 0.000009667449
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint3/joint1
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.x
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.y
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAngles.z
+    path: Dummy_Char_Ctrl_Reference/Dummy_Char_Ctrl_Hips/Dummy_Char_Ctrl_Spine/Dummy_Char_Ctrl_Spine1/Dummy_Char_Ctrl_Spine2/Dummy_Char_Ctrl_LeftShoulder/Dummy_Char_Ctrl_LeftArm/Dummy_Char_Ctrl_LeftForeArm/Dummy_Char_Ctrl_LeftHand/Dummy_Char_Ctrl_LeftHandRing1/locator1/joint6/joint5/joint4/joint2
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []

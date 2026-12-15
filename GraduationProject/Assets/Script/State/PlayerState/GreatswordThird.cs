@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class GreatswordThird : PlayerStateAttackBase
 {
+    GameObject m_shield; // 大盾のデータ
+
     public GreatswordThird(NetworkObject parentObject, GameObject cameraObject) : base(parentObject, cameraObject)
     {
         m_attackTimeMax = 1.2f; // 全体の攻撃時間
@@ -24,6 +26,9 @@ public class GreatswordThird : PlayerStateAttackBase
 
         // アニメーションを再生する
         m_playerAvatar.Animator.Animator.SetBool("AttackThirdFlag", true);
+        // 大盾を出現させる
+        m_shield = m_parentObject.transform.Find("Shield").gameObject;
+        m_shield.GetComponent<Shield>().GetAnimator().Animator.SetBool("AttackThirdFlag", true);
     }
 
     public override void OnUpdate()
@@ -74,6 +79,9 @@ public class GreatswordThird : PlayerStateAttackBase
             // 攻撃が終わったことによるフラグを立てる
             m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
             m_playerAvatar.Animator.Animator.SetBool("GreateswordFlag", false);
+            // 武器も攻撃終了フラグを立てる
+            m_shield.GetComponent<Shield>().Animator.Animator.SetBool("AttackEndFlag", true);
+            m_shield.SetActive(false);
         }
     }
 }

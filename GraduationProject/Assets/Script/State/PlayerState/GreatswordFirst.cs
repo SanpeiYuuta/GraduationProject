@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class GreatswordFirst : PlayerStateAttackBase
 {
+    GameObject m_shield; // 大盾のデータ
+
     public GreatswordFirst(NetworkObject parentObject, GameObject cameraObject) : base(parentObject, cameraObject)
     {
         m_attackTimeMax = 1.0f; // 全体の攻撃時間
@@ -26,6 +28,12 @@ public class GreatswordFirst : PlayerStateAttackBase
         m_playerAvatar.Animator.Animator.SetBool("AttackFlag", true);
         m_playerAvatar.Animator.Animator.SetBool("GreateswordFlag", true);
         m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", false);
+
+        // 大盾を出現させる
+        m_shield = m_parentObject.transform.Find("Shield").gameObject;
+        m_shield.SetActive(true);
+        m_shield.GetComponent<Shield>().GetAnimator().Animator.SetBool("AttackFlag", true);
+        m_shield.GetComponent<Shield>().GetAnimator().Animator.SetBool("AttackEndFlag", false);
     }
 
     public override void OnUpdate()
@@ -86,6 +94,8 @@ public class GreatswordFirst : PlayerStateAttackBase
 
             // 攻撃アニメーション終了フラグを立てる
             m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
+            m_shield.GetComponent<Shield>().Animator.Animator.SetBool("AttackEndFlag", true);
+            m_shield.SetActive(false);
         }
         else if (m_isNextAttack && m_countAttackTime >= m_graceTimeNextAttack)
         {
@@ -99,6 +109,8 @@ public class GreatswordFirst : PlayerStateAttackBase
             // 攻撃が終わったことによるフラグを立てる
             m_playerAvatar.Animator.Animator.SetBool("AttackEndFlag", true);
             m_playerAvatar.Animator.Animator.SetBool("GreateswordFlag", false);
+            m_shield.GetComponent<Shield>().Animator.Animator.SetBool("AttackEndFlag", true);
+            m_shield.SetActive(false);
         }
     }
 
