@@ -61,7 +61,11 @@ public class AssaultRifleShotState : PlayerStateAttackBase
         var inputDeta = avater.GetInputDetas();
         var dodgeInputDeta = inputDeta["Dodge"];
         var attackAction = inputDeta["Attack"];
+        var inputActions = avater.GetInputActions();
 
+        float pressdValue = inputActions["Shot"].ReadValue<float>();
+        float pressdValueMax = 0.7f; // 押し込みの閾値
+        Debug.Log("RT押し込み：" + pressdValue);
 
         if (dodgeInputDeta.pressed && avater.CanDodgeFlag) // 回避状態移行
         {
@@ -69,7 +73,7 @@ public class AssaultRifleShotState : PlayerStateAttackBase
             myState.ChangeState("Dodge");
             m_playerAvatar.CanDodgeFlag = false;
         }
-        else if (attackAction.pressed && !m_isShot) // 攻撃状態移行
+        else if (pressdValue >= pressdValueMax && !m_isShot) // 攻撃状態移行
         {
             m_isShot = true; // 撃ったフラグを立てる
             //AttackStateChange();

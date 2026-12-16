@@ -15,9 +15,17 @@ public enum E_weapon
     AssaultRifle
 }
 
+// 入力取得の判定条件の違い
+public enum E_inputType
+{
+    Button,
+    Valve
+}
+
 // 入力についてのデータ構造
 public class InputDeta
 {
+    public E_inputType inputType;
     public bool pressed;
     public bool released;
 
@@ -92,6 +100,8 @@ public class PlayerAvatar : NetworkBehaviour
     private InputAction m_weaponChangeAction;
     private InputAction m_moveTypeChangeAction;
     private InputAction m_adsChange;
+    private InputAction m_shotAction;
+    private InputAction m_adsChangeGamePadAction;
 
     // 入力処理
     private bool m_attackPressed = false;
@@ -146,21 +156,28 @@ public class PlayerAvatar : NetworkBehaviour
         m_inputActions.Add("Move", m_moveAction);
         m_dodgeAction = InputSystem.actions.FindAction("Dodge");
         m_inputActions.Add("Dodge", m_dodgeAction);
-        m_inputDetas.Add("Dodge", new InputDeta { pressed = false, released = false });
+        m_inputDetas.Add("Dodge", new InputDeta { inputType = E_inputType.Button, pressed = false, released = false });
         m_dashAction = InputSystem.actions.FindAction("Dash");
         m_inputActions.Add("Dash", m_dashAction);
         m_attackAction = InputSystem.actions.FindAction("Attack");
         m_inputActions.Add("Attack", m_attackAction);
-        m_inputDetas.Add("Attack", new InputDeta { pressed = false, released = false });
+        m_inputDetas.Add("Attack", new InputDeta { inputType = E_inputType.Button, pressed = false, released = false });
         m_barrierAction = InputSystem.actions.FindAction("Barrier");
         m_inputActions.Add("Barrier", m_barrierAction);
-        m_inputDetas.Add("Barrier", new InputDeta { pressed = false, released = false });
+        m_inputDetas.Add("Barrier", new InputDeta { inputType = E_inputType.Button, pressed = false, released = false });
         m_weaponChangeAction = InputSystem.actions.FindAction("WeaponChange");
         m_inputActions.Add("WeponChange", m_weaponChangeAction);
         m_moveTypeChangeAction = InputSystem.actions.FindAction("MoveTypeChange");
         m_inputActions.Add("MoveTypeChange", m_moveTypeChangeAction);
         m_adsChange = InputSystem.actions.FindAction("ADSChange");
         m_inputActions.Add("ADSChange", m_adsChange);
+        m_shotAction = InputSystem.actions.FindAction("Shot");
+        m_inputActions.Add("Shot", m_shotAction);
+        m_inputDetas.Add("Shot", new InputDeta { inputType = E_inputType.Valve, pressed = false, released = false });
+        m_adsChangeGamePadAction = InputSystem.actions.FindAction("ADSChange_GamePad");
+        m_inputActions.Add("ADSChange_GamePad", m_adsChangeGamePadAction);
+        m_inputDetas.Add("ADSChange_GamePad", new InputDeta { inputType = E_inputType.Valve, pressed = false, released = false });
+        
 
         // ↓これはInputSystemのアクションマップを使用しない場合の例
         // 直接コードでアクションを書くときはこうなる
@@ -360,17 +377,40 @@ public class PlayerAvatar : NetworkBehaviour
         {
             var inputName = inputDeta.Key;
             var inputStruct = inputDeta.Value;
+            var inputType = inputStruct.inputType;
             var inputAction = m_inputActions[inputName];
 
-            if (inputAction.WasPressedThisFrame())
+            if (inputType == E_inputType.Button)
             {
-                inputStruct.pressed = true;
+                if (inputAction.WasPressedThisFrame())
+                {
+                    inputStruct.pressed = true;
+                }
+                else if (inputAction.WasReleasedThisFrame())
+                {
+                    inputStruct.released = true;
+                }
             }
-            if (inputAction.WasReleasedThisFrame())
+            else if(inputType == E_inputType.Valve) // 処理がvalveの時の入力判定
             {
-                inputStruct.released = true;
+                float pressedValue = 0.7f;
+                float releasedValue = 0.0f;
+                
+                if(inputAction.ReadValue<float>() >= pressedValue)
+                {
+                    inputStruct.pressed = true;
+                }
+                else if(inputAction.ReadValue<float>() <= releasedValue)
+                {
+                    inputStruct.released = true;
+                }
             }
+
+
         }
+
+        //// トリガーの入力を確認する
+        //Debug.Log("RTトリガー入力：" + m_shotAction.ReadValue<float>());
 
         // 持っている武器を変更する
         var weponChangeValue = m_weaponChangeAction.ReadValue<Vector2>();
@@ -405,10 +445,20 @@ public class PlayerAvatar : NetworkBehaviour
             //Debug.Log("トリガーが押された");
         }
 
-        // カメラ追従処理の更新
+        // カメラ追従処理の更新(キーボード版)
         if (m_inputActions["MoveTypeChange"].WasPressedThisFrame())
         {
             m_cameraFllow = !m_cameraFllow;
+        }
+
+        // カメラ追従処理の更新(ゲームパット版)
+        if (m_inputActions["ADSChange_GamePad"].ReadValue<float>() >= 0.7f)
+        {
+            m_cameraFllow = true;
+        }
+        else if(m_inputActions["ADSChange_GamePad"].ReadValue<float>() <= 0.0f)
+        {
+            m_cameraFllow = false;
         }
     }
 

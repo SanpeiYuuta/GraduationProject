@@ -147,8 +147,8 @@ public class CameraMoveVer2 : MonoBehaviour
             //m_inpactAtPos.y += m_addInpact;
 
 
-            Debug.Log("追加される衝撃：" + m_addInpact);
-            Debug.Log("移動するピッチ:" + m_addInpactPitch);
+            //Debug.Log("追加される衝撃：" + m_addInpact);
+            //Debug.Log("移動するピッチ:" + m_addInpactPitch);
             //Debug.Log("現在の衝撃による差：" + m_inpactAtPos);
             //// 反動上限
             //if(m_inpactAtPos.y > 1)
@@ -160,7 +160,7 @@ public class CameraMoveVer2 : MonoBehaviour
             // 銃を撃ったことによる衝撃がなくなったら元の注視点に戻す
             if (m_addInpactPitch <= -0.0f)
             {
-                Debug.Log("衝撃終了");
+                //Debug.Log("衝撃終了");
                 //m_cameraObject.transform.LookAt(m_atPos);
                 //m_inpactAtPos = default;
                 m_addInpactPitch = 0.0f;
@@ -176,11 +176,11 @@ public class CameraMoveVer2 : MonoBehaviour
                 m_addInpactPitch -= deceleration * deltaTime;
             }
 
-            Debug.Log("m_radX：" + m_radX);
+            //Debug.Log("m_radX：" + m_radX);
         }
         else if(!m_inpactFlag)
         {
-            Debug.Log("衝撃無し");
+            //Debug.Log("衝撃無し");
             m_cameraObject.transform.LookAt(m_atPos);
         }
 

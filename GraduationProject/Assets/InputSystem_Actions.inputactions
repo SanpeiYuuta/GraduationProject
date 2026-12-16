@@ -147,9 +147,29 @@
                     "priority": 0
                 },
                 {
+                    "name": "ADSChange_GamePad",
+                    "type": "Value",
+                    "id": "3cbea1ec-05f4-4c8a-a6b5-bf79e54522eb",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                },
+                {
+                    "name": "Shot",
+                    "type": "Value",
+                    "id": "528cb69b-8ff7-446b-9894-1fc9f2c2a222",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                },
+                {
                     "name": "ADSChange",
                     "type": "Button",
-                    "id": "3cbea1ec-05f4-4c8a-a6b5-bf79e54522eb",
+                    "id": "12bff3b9-006a-46c1-b6f6-203f925cf334",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -447,7 +467,7 @@
                 {
                     "name": "",
                     "id": "eb40bb66-4559-4dfa-9a2f-820438abb426",
-                    "path": "<Mouse>/rightButton",
+                    "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -622,8 +642,41 @@
                 },
                 {
                     "name": "",
-                    "id": "898cc583-c7eb-4b0b-a47e-4b25a823ead4",
+                    "id": "8e48a3ef-df5f-4cbb-81a3-efa747e0cbf3",
+                    "path": "<Gamepad>/rightTrigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Shot",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "1bf59d75-4665-45b3-a745-d38a64a6e285",
                     "path": "<Gamepad>/leftTrigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ADSChange_GamePad",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "51d98184-a7e4-4000-8bb8-b8b9c4ce2267",
+                    "path": "<Mouse>/rightButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ADSChange",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "658074d3-ea58-4a75-89e8-c1d6273647b1",
+                    "path": "<Gamepad>/leftStickPress",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
