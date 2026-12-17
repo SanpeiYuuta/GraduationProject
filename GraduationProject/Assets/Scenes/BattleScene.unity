@@ -2960,10 +2960,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4063018937512179904, guid: f8e94a451a955b6439e49198a3468d0e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1952916204}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f8e94a451a955b6439e49198a3468d0e, type: 3}
 --- !u!1 &1140765259
 GameObject:
@@ -4841,24 +4838,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1952916203 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4063018937512179904, guid: f8e94a451a955b6439e49198a3468d0e, type: 3}
-  m_PrefabInstance: {fileID: 1116310638}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1952916204
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1952916203}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 852621291e6aca54081d446a59188746, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerGunManager
-  m_assaultRifle: {fileID: 11400000, guid: fbac75ddafd42e042b11db8a5916c964, type: 2}
 --- !u!1 &1985976179
 GameObject:
   m_ObjectHideFlags: 0
