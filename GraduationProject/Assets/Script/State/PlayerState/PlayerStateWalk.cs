@@ -67,7 +67,7 @@ public class PlayerStateWalk : PlayerStateBase
                 {
                     Debug.Log("アサルトライフル所持移行");
                     var myState = m_playerAvatar.GetStateMachinePlayer();
-                    myState.ChangeState("AssaultRifleShot");
+                    myState.ChangeState("GunMove");
                 }
 
                 break;

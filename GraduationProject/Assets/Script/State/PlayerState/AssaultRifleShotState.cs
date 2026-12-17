@@ -18,6 +18,17 @@ public class AssaultRifleShotState : PlayerStateAttackBase
     bool m_isHipShot = true; // 腰打ち状態か
     bool m_isShot = false; // 撃ったかどうかのフラグ
 
+    int m_maxReserveAmmo = 120; // 予備弾数
+    int m_currentReserveAmmo = 120; // 現在の予備弾数
+    int m_maxMagazineAmmo = 30; // マガジンの最大装弾数
+    int m_currentMagazineAmmo = 30; // 現在入っているマガジンの弾数
+
+    // リロード関係
+    bool m_isReload = false; // リロードしているか
+    bool m_reloadFlag = false; // リロードするのか
+    float m_maxReloadTime = 1.0f; // リロード時間
+    float m_currentReloadTime = 0.0f; // リロード時間計測
+
     public AssaultRifleShotState(NetworkObject parentObject,GameObject cameraObject):base(parentObject,cameraObject)
     {
         m_attackTimeMax = 0.5f; // 全体の攻撃時間
@@ -50,6 +61,13 @@ public class AssaultRifleShotState : PlayerStateAttackBase
             // 次の攻撃に移行してよいか確認をする
             NextAttackFlag(true);
         }
+        else if(m_reloadFlag)
+        {
+            Debug.Log("リロードしている");
+            // リロードしている
+            Reload();
+        }
+
         NextState();
 
         // 腰打ちかどうか受け取る
@@ -65,7 +83,6 @@ public class AssaultRifleShotState : PlayerStateAttackBase
 
         float pressdValue = inputActions["Shot"].ReadValue<float>();
         float pressdValueMax = 0.7f; // 押し込みの閾値
-        Debug.Log("RT押し込み：" + pressdValue);
 
         if (dodgeInputDeta.pressed && avater.CanDodgeFlag) // 回避状態移行
         {
@@ -79,7 +96,6 @@ public class AssaultRifleShotState : PlayerStateAttackBase
             //AttackStateChange();
         }
 
-        Debug.Log("射撃フラグ：" + m_isShot);
 
         //移動処理
         UpdetaPos();
@@ -234,6 +250,20 @@ public class AssaultRifleShotState : PlayerStateAttackBase
     // 攻撃コリジョン発生
     protected override void AttackCollisionOccurs()
     {
+        // マガジンに弾が入っているか確認
+        if (m_currentMagazineAmmo <= 0)
+        {
+            // 入っていなかった時リロードする
+            m_reloadFlag = true;
+
+            // リセット
+            m_countAttackTime = 0.0f; // 攻撃時間をリセットする
+            m_attackCollisionFlag = false; // 攻撃判定出現フラグをリセットする
+            m_isShot = false; // 撃ったフラグをリセットする
+
+            return;
+        }
+
         var playerPos = m_playerAvatar.transform.position;
         playerPos.y += 0.6f;
         var playerForward = m_playerAvatar.transform.forward;
@@ -271,6 +301,9 @@ public class AssaultRifleShotState : PlayerStateAttackBase
             var cameraMove = m_camera.GetComponent<CameraMoveVer2>();
             cameraMove.Inpact = inpact;
 
+            // 弾を消費する
+            m_currentMagazineAmmo--;
+
             // リセット
             //m_countAttackTime = 0.0f;
             m_attackCollisionFlag = true;
@@ -288,6 +321,32 @@ public class AssaultRifleShotState : PlayerStateAttackBase
         if (currentWeapon != E_weapon.AssaultRifle)
         {
             m_playerAvatar.GetStateMachinePlayer().ChangeState("Walk");
+        }
+    }
+
+    // リロード処理
+    protected void Reload()
+    {
+        m_currentReloadTime += m_deltaTime;
+        GameObject.Find("Canvas").transform.Find("ReloadText").gameObject.SetActive(true);// デバック用に
+
+        // リロード完了
+        if(m_currentReloadTime >= m_maxReloadTime)
+        {
+            int reloadNum = m_maxMagazineAmmo; // リロードする球数
+            int afterReseverAmmo = m_currentReserveAmmo - reloadNum;
+
+            // 弾数が足りない場合所持している弾だけ入れておく
+            if (afterReseverAmmo < 0)
+            {
+                reloadNum -= afterReseverAmmo;
+            }
+
+            GameObject.Find("Canvas").transform.Find("ReloadText").gameObject.SetActive(true);// デバック用に
+
+            // リロードした
+            m_currentMagazineAmmo = reloadNum;
+            m_isReload = false;
         }
     }
 }

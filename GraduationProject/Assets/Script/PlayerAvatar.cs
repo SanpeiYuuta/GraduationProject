@@ -44,6 +44,12 @@ public class Loadout
 
     // 現在選択している武器の番号
     public int m_currentWeaponNum;
+
+    // 現在選択している武器のゲッタ
+    public E_weapon GetCurrentWeapon()
+    {
+        return m_gearWeaponList[m_currentWeaponNum];
+    }
 }
 
 
